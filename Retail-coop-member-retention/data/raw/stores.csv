@@ -1,0 +1,9 @@
+store_id,store_name,district,region,store_type,floor_area_sqm,opened_date,latitude,longitude
+ST01,Nakasero,Kampala,Central,Supermarket,1650,2014-03-10,0.325,32.581
+ST02,Ntinda,Kampala,Central,Supermarket,1400,2016-08-22,0.3708,32.6165
+ST03,Kawempe,Kampala,Central,Mini-mart,620,2017-05-15,0.3769,32.5603
+ST04,Makindye,Kampala,Central,Supermarket,1100,2018-10-01,0.2921,32.5878
+ST05,Wakiso Town,Wakiso,Central,Mini-mart,540,2019-06-17,0.4044,32.4594
+ST06,Entebbe,Wakiso,Central,Supermarket,1250,2020-09-07,0.0512,32.4637
+ST07,Mukono Town,Mukono,Central,Mini-mart,580,2021-03-01,0.3533,32.7553
+ST08,Jinja Town,Jinja,Eastern,Supermarket,1300,2022-04-04,0.4244,33.2041
