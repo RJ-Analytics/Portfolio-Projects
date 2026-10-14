@@ -1,0 +1,13 @@
+step,detail,rows_affected
+load,raw membership rows,12485
+dedupe,duplicate member_id rows dropped,85
+names,names changed by cleaning,4235
+gender,non-standard labels remapped,4365
+dob,placeholder (1900) or future DOB set to missing,136
+join_date,blank join dates (filled later from first purchase),25
+phone,blank or too-short phones set to missing,494
+email,blank or malformed emails set to missing,6145
+district,typos / casing repaired,503
+district,blank districts imputed from home store,186
+channel,variants mapped / blanks set to Unknown,749
+household,impossible household sizes set to missing,62

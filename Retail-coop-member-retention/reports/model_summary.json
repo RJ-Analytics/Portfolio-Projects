@@ -1,0 +1,7 @@
+{
+  "test_auc_logreg": 0.7182230355954436,
+  "test_auc_gb": 0.7210861520160405,
+  "baseline_churn_rate_test": 0.22451330491878815,
+  "n_test": 8681,
+  "best_model_name": "Gradient boosting"
+}

@@ -1,0 +1,12 @@
+step,detail,rows_affected
+union,rows after unioning 3 files,167326
+dedupe,duplicates identical on every column,331
+dedupe,duplicate transaction_ids dropped (incl. copies differing only in till_no),500
+keys,till sales with no member id (kept for store KPIs),667
+keys,"member ids not found in members (orphans, excluded from member analysis)",496
+items,category labels 31 -> 10,515866
+returns,returns (negative baskets) split out,1795
+reconcile,baskets ~10x too high -> corrected from item lines,116
+reconcile,"other baskets that still do not match their lines (flagged, value kept)",1328
+items,missing/zero item counts rebuilt from item lines,827
+time,"timestamps outside trading hours flagged (date kept, hour not trusted)",1045

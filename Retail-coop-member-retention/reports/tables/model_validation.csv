@@ -1,0 +1,10 @@
+model,valid_auc
+GradBoost depth=3 iters=300,0.7121433735142315
+GradBoost depth=3 iters=150,0.7121433735142315
+GradBoost depth=2 iters=300,0.7112839659546303
+GradBoost depth=4 iters=300,0.710552418773266
+GradBoost depth=4 iters=150,0.710552418773266
+GradBoost depth=2 iters=150,0.7103985291484793
+LogReg C=0.1,0.7087678300338868
+LogReg C=1.0,0.7087333210044665
+LogReg C=0.01,0.7086342181507467
