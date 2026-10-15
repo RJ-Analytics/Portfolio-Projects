@@ -2,7 +2,7 @@
 
 **Budget variance analysis for a distribution company: Python · SQL (MySQL) · Excel · Power BI**
 
-*Author: [Your name]
+Author: [Your name]
 
 A distribution company's finance team reviewed every cost line every month. It took days, and the board was still surprised by costs. This project
 rebuilds the process on 24 months of messy ledger exports: clean and reconcile them, map accounts to budget lines, split every variance into
