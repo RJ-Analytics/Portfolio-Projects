@@ -1,0 +1,10 @@
+step,detail,rows_affected
+labels,category labels collapsed to 5 codes (from 20 spellings),20
+dedupe,duplicate depot-month-category rows dropped,8
+recon,depot-months out by more than 0.5% if the ledger is read by posting month (before the cut-off fix),6
+recon,depot-months out by more than 0.5% after the cut-off fix,0
+recon,depot-months missing from the sales system export,1
+impute,depot-month-category rows rebuilt from ledger revenue / neighbouring-month price per case,5
+dedupe,duplicate fleet-log rows dropped,2
+impute,blank delivery_km filled from litres x that depot's km-per-litre for the year,1
+output,actual driver rows written,864
