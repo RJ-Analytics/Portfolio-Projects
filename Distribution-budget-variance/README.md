@@ -1,6 +1,7 @@
 # Where the budget actually leaks
 
 **Budget variance analysis for a distribution company: Python · SQL (MySQL) · Excel · Power BI**
+
 *Author: [Your name] · Data: fully simulated · Currency: UGX*
 
 A distribution company's finance team reviewed every cost line every month. It took days, and the board was still surprised by costs. This project
