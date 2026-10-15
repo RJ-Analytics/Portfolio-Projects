@@ -1,6 +1,6 @@
 # Retail Co-op Member Retention: who is really at risk?
 
-**Python · SQL (MySQL) · Tableau · scikit-learn** | Case study on **simulated data** (8 stores, 12,400 members, 165,000 till transactions, UGX)
+**Python · SQL (MySQL) · Tableau · scikit-learn** 
 
 > **Simulated data.** Every name, phone number, email and transaction in this project is randomly generated. Any resemblance to real people or a real co-op is coincidence.
 
