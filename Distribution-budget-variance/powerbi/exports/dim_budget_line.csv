@@ -1,0 +1,35 @@
+budget_line_id,budget_line,section,cost_group,behaviour,driver,timing_eligible,sort_order,section_order,profit_sign
+REV-BEV,Net sales - Beverages,Revenue,Revenue,Variable,cases_sold,N,1,1,1
+REV-FDS,Net sales - Packaged Foods,Revenue,Revenue,Variable,cases_sold,N,2,1,1
+REV-HHC,Net sales - Household Care,Revenue,Revenue,Variable,cases_sold,N,3,1,1
+REV-PCR,Net sales - Personal Care,Revenue,Revenue,Variable,cases_sold,N,4,1,1
+REV-STA,Net sales - Stationery & Other,Revenue,Revenue,Variable,cases_sold,N,5,1,1
+COGS-BEV,Cost of sales - Beverages,Cost of sales,Cost of sales,Variable,cases_sold,N,6,2,-1
+COGS-FDS,Cost of sales - Packaged Foods,Cost of sales,Cost of sales,Variable,cases_sold,N,7,2,-1
+COGS-HHC,Cost of sales - Household Care,Cost of sales,Cost of sales,Variable,cases_sold,N,8,2,-1
+COGS-PCR,Cost of sales - Personal Care,Cost of sales,Cost of sales,Variable,cases_sold,N,9,2,-1
+COGS-STA,Cost of sales - Stationery & Other,Cost of sales,Cost of sales,Variable,cases_sold,N,10,2,-1
+COGS-FRT,Inbound freight & clearing,Cost of sales,Cost of sales,Variable,cases_sold,N,11,2,-1
+COGS-SHR,Stock shrinkage & write-offs,Cost of sales,Cost of sales,Variable,net_sales_ugx,N,12,2,-1
+SAL,Salaries & wages,Operating expense,People,Fixed,,N,13,3,-1
+NSF,NSSF employer contribution,Operating expense,People,Fixed,,N,14,3,-1
+ALW,Allowances & overtime,Operating expense,People,Variable,cases_sold,N,15,3,-1
+COM,Sales commissions,Operating expense,People,Variable,net_sales_ugx,N,16,3,-1
+FUEL,Fuel - delivery fleet,Operating expense,Fleet & transport,Variable,fuel_litres,N,17,3,-1
+REP,Vehicle repairs & maintenance,Operating expense,Fleet & transport,Variable,delivery_km,N,18,3,-1
+FINS,Fleet insurance,Operating expense,Fleet & transport,Lump sum,,Y,19,3,-1
+LAB,Casual labour (loaders),Operating expense,Fleet & transport,Variable,cases_sold,N,20,3,-1
+THIRD,Third-party transport hire,Operating expense,Fleet & transport,Variable,cases_sold,N,21,3,-1
+RENT,Depot & warehouse rent,Operating expense,Premises,Fixed,,N,22,3,-1
+UTIL,Electricity & water,Operating expense,Premises,Fixed,,N,23,3,-1
+SEC,Security services,Operating expense,Premises,Fixed,,N,24,3,-1
+PROMO,Trade promotions & advertising,Operating expense,Sales & marketing,Phased,,Y,25,3,-1
+TRVL,Travel & subsistence,Operating expense,Sales & marketing,Fixed,,N,26,3,-1
+PROF,Professional fees,Operating expense,Admin & finance,Lump sum,,Y,27,3,-1
+BANK,Bank charges,Operating expense,Admin & finance,Variable,net_sales_ugx,N,28,3,-1
+TEL,Telecom & internet,Operating expense,Admin & finance,Fixed,,N,29,3,-1
+IT,Software & IT support,Operating expense,Admin & finance,Fixed,,N,30,3,-1
+LIC,Licences & permits,Operating expense,Admin & finance,Lump sum,,Y,31,3,-1
+DEP,Depreciation,Operating expense,Depreciation & provisions,Fixed,,N,32,3,-1
+BAD,Bad debt expense,Operating expense,Depreciation & provisions,Variable,net_sales_ugx,N,33,3,-1
+SUND,Office & sundry,Operating expense,Other,Fixed,,N,34,3,-1

@@ -1,0 +1,4 @@
+cutoff,fy_actual,fy_static_forecast,fy_rolling_forecast,fy_static_error_pct,fy_rolling_error_pct,line_wape_static,line_wape_rolling,next_q_budget_error_pct,next_q_rolling_error_pct
+end of month 3,614300050.0,593875706.0,587994392.71604,-0.03325,-0.04282,0.04455,0.04787,-0.03416,-0.05425
+end of month 6,614300050.0,598745194.0,599709551.08141,-0.02532,-0.02375,0.03202,0.03529,-0.14946,-0.14819
+end of month 9,614300050.0,623440209.0,616945190.06442,0.01488,0.00431,0.04139,0.01781,0.05235,0.01515

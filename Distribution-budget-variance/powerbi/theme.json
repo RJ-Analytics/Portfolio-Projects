@@ -1,0 +1,31 @@
+{
+  "name": "Budget variance",
+  "dataColors": [
+    "#0F4C5C",
+    "#E36414",
+    "#C9A227",
+    "#2E8B57",
+    "#8C8C8C",
+    "#C0392B",
+    "#5F9EA0",
+    "#7A4E2D"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#1F2933",
+  "tableAccent": "#0F4C5C",
+  "good": "#2E8B57",
+  "bad": "#C0392B",
+  "neutral": "#C9A227",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 14,
+      "color": "#0F4C5C"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#1F2933"
+    }
+  }
+}
