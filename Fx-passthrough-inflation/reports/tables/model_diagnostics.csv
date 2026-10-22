@@ -1,0 +1,12 @@
+"item","value"
+"observations",28
+"R-squared",0.800247657584172
+"adjusted R-squared",0.700371486376258
+"AIC",23.8096270593655
+"Residual std error",0.311702089662798
+"Durbin-Watson",1.30014270136976
+"Breusch-Godfrey (order 2) p",0.041165926180027
+"Breusch-Pagan p",0.617319370094837
+"RESET p",0.631242240735355
+"Jarque-Bera (normal residuals) p",0.359883828418951
+"Newey-West lags",3

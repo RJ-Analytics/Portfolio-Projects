@@ -1,0 +1,3 @@
+step,detail,count
+merge,quarters after joining 6 sources,33
+sample,"estimation quarters (2019Q1-2025Q4), each with all 4 exchange-rate lags available",28

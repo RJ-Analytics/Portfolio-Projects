@@ -1,0 +1,11 @@
+step,detail,count
+read,rows in the export,2280
+dates,rows in the second date layout (yyyy/mm/dd),1051
+dedupe,duplicate date rows dropped,25
+weekends,Saturday rows dropped (stale copies of Friday),117
+blanks,bank-holiday rows with no rate dropped,90
+units,"rows quoted as USD per UGX, inverted back to UGX per USD",14
+outliers,"rates with a misplaced decimal (x10 or /10), corrected",6
+gaps,business days with no observation in total (holidays + export gaps),105
+gaps,runs of 5+ consecutive missing business days (export gaps),1
+quarterly,quarters built (minimum observations in a quarter: 49),33

@@ -1,0 +1,6 @@
+# R >= 4.2. Install once:  install.packages(c("sandwich", "lmtest", "tseries", "ggplot2"))
+# Debian/Ubuntu alternative: sudo apt install r-base-core r-cran-sandwich r-cran-lmtest r-cran-tseries r-cran-ggplot2
+sandwich   # Newey-West (HAC) covariance
+lmtest     # coeftest, Breusch-Godfrey, Breusch-Pagan, RESET, Durbin-Watson
+tseries    # Jarque-Bera
+ggplot2    # figures
