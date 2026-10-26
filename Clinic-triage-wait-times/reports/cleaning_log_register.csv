@@ -1,0 +1,16 @@
+step,detail,count
+read,rows in the register export,18595
+test,test records removed (Patient_Ref begins TEST),15
+dedupe,"duplicate rows (double registration, same Visit_ID and content) dropped",60
+dates,rows in the d-Mon-yyyy layout,30
+dates,rows typed with the wrong year (2024); year corrected and checked against neighbouring Visit_IDs,12
+times,rows with 12-hour AM/PM times (after the register software update),13769
+swap,arrival and seen times entered in the wrong boxes: swapped back,40
+ampm,consult start recorded as AM instead of PM: +12 hours,25
+type,rows with no arrival type,370
+type,  no appointment time and no tag: set to Walk-in (about 96% likely right; flagged type_inferred),161
+outcome,"rows with a blank outcome, derived from whether a consult time exists",185
+outcome,rows where outcome and consult time disagree (should be 0),0
+labels,age-group spellings collapsed to 4 groups,12
+weeks,study weeks (Monday start) from 1 to 39; first post-change week is 19,39
+output,clean visits written,18520

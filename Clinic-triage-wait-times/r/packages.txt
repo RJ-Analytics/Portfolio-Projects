@@ -1,0 +1,7 @@
+# R >= 4.2. Install once:  install.packages(c("sandwich", "lmtest", "survival", "ggplot2", "scales"))
+# Debian/Ubuntu:  sudo apt install r-base-core r-cran-sandwich r-cran-lmtest r-cran-survival r-cran-ggplot2 r-cran-scales
+sandwich   # Newey-West errors
+lmtest     # coeftest
+survival   # Kaplan-Meier time to being seen
+ggplot2    # figures
+scales

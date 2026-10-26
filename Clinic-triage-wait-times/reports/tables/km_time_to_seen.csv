@@ -1,0 +1,5 @@
+"arrival_type","period","n","left_unseen_pct","km_median","km_lo","km_hi","median_seen_only"
+"Booked","Before rule",5103,7.30942582794435,67,65,70,61.5
+"Booked","After rule",5680,5.45774647887324,37,34,40,31
+"Walk-in","Before rule",3677,9.79059015501768,61,58,63,54
+"Walk-in","After rule",4060,9.11330049261084,52,49,55,45
