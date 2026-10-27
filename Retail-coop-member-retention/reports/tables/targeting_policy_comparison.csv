@@ -1,5 +1,0 @@
-policy,members_contacted,churners_reached,share_of_all_churners,churner_spend_reached_ugx,share_of_churner_spend
-"Long-tenured members (25+ months), random pick",1736,377,0.19343252950230888,174539600.0,0.2310213977872245
-Random 20% of active members,1736,391,0.20061570035915854,158960200.0,0.2104004340363835
-Top 20% by model risk (Gradient boosting),1736,742,0.3807080554130323,137080600.0,0.18144049729408918
-Top 20% by risk x spend (expected value at risk),1736,389,0.1995895330938943,332741200.0,0.4404177454594741
