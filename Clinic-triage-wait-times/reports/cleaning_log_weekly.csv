@@ -1,7 +1,0 @@
-step,detail,count
-roster,open days with visits but no roster row,10
-roster,  filled with the usual number for that weekday and staffing period (flagged doctors_filled),10
-calendar,weekdays with no visits (clinic closed),5
-weekly,study weeks built (all complete: Monday to Saturday),39
-weekly,share of post-change booked visits tagged Fast-track (per mille),174
-reconcile,"months compared with the clinic report (max abs difference in average wait, tenths of a minute)",0

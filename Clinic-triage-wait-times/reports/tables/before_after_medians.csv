@@ -1,4 +1,0 @@
-"group","median_before","median_after","change","change_ci_lo","change_ci_hi","before_ci_lo","before_ci_hi","after_ci_lo","after_ci_hi","n_before","n_after"
-"Booked",61.5,31,-30.5,-41,-19,55,68,24,40,4730,5370
-"Walk-in",54,45,-9,-18,2,47,60,39,53,3317,3690
-"All",59,38,-21,-30,-11,51,64.0249999999999,31,45.5124999999999,8047,9060
