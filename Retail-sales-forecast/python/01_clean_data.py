@@ -1,13 +1,3 @@
-"""
-Step 2 - Clean the raw exports with pandas.
-
-Reads  : data/raw/*.csv
-Writes : data/clean/orders_clean.csv, products_clean.csv, customers_clean.csv, promotions_clean.csv
-         docs/cleaning_log.csv  (one line per problem found: what, how many rows, what I did)
-
-Rule I followed: never silently drop or change data. Every fix is counted in the log.
-Run:  python python/02_clean_data.py
-"""
 import re
 from pathlib import Path
 import numpy as np
