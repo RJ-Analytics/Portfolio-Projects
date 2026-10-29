@@ -1,6 +1,6 @@
 <div align="center">
 
-# Project 1 · Retail sales: what drives sales, and what comes next
+# Retail sales: what drives sales, and what comes next
 
 **Which products and months bring in the most sales, and how much should the store expect in the next six months?**
 
@@ -10,7 +10,7 @@
 
 </div>
 
-> All data in this project is synthetic. I generated it to look like a real, messy till export, so every step below (including the cleaning) is real work on realistic mess. The generator is in `python/01_generate_data.py`.
+> All data in this project is synthetic.
 
 ## The result in 30 seconds
 
