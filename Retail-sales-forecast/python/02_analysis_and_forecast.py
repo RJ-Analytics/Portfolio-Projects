@@ -1,14 +1,3 @@
-"""
-Step 3 - Analyse the clean data and forecast sales for Jan-Jun 2026.
-
-Reads  : data/clean/*.csv
-Writes : data/output/*.csv   (monthly sales, category summary, backtest, forecast, KPIs ...)
-
-The forecast is deliberately simple so I can explain and rebuild it in Excel:
-    forecast for a month = same month last year x growth rate
-I test it against three even simpler methods on months it has not seen (a backtest).
-Run:  python python/03_analysis_and_forecast.py
-"""
 from pathlib import Path
 import numpy as np
 import pandas as pd
