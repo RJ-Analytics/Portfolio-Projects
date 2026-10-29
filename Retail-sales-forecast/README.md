@@ -61,10 +61,9 @@ How I decided what counts as a sale: **only orders with status Completed**. Canc
 │   ├── clean/                   <- the cleaned tables (these load into MySQL)
 │   └── output/                  <- analysis results, forecast, and Tableau files
 ├── python/
-│   ├── 01_generate_data.py      <- creates the synthetic messy data
-│   ├── 02_clean_data.py         <- cleaning, with a counted log of every fix
-│   ├── 03_analysis_and_forecast.py
-│   └── 04_charts_and_exports.py <- preview charts + Tableau workbook
+│   ├── 01_clean_data.py         <- cleaning, with a counted log of every fix
+│   ├── 02_analysis_and_forecast.py
+│   └── 03_charts_and_exports.py <- preview charts + Tableau workbook
 ├── sql/
 │   ├── 01_create_tables.sql     <- the data model (keys and relationships)
 │   ├── 02_load_data.sql
