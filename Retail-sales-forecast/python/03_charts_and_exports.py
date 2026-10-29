@@ -1,12 +1,3 @@
-"""
-Step 4 - Make preview charts and the files I load into Tableau Public.
-
-Reads  : data/clean/orders_clean.csv, data/output/*.csv, docs/cleaning_log.csv
-Writes : images/*.png
-         data/output/tableau_data.xlsx  (one workbook, one sheet per table)
-         data/output/tableau_orders.csv (every order, one flat table)
-Run:  python python/04_charts_and_exports.py
-"""
 from pathlib import Path
 import matplotlib
 matplotlib.use("Agg")
