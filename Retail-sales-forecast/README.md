@@ -112,7 +112,7 @@ Then I used a pivot table on each text column to see every spelling in use. That
 
 ## 4. Step 2: Clean it
 
-Script: `python/02_clean_data.py`. Output: `data/clean/*.csv` and a **cleaning log** (`docs/cleaning_log.csv`) that counts how many rows each fix touched.
+Script: `python/01_clean_data.py`. Output: `data/clean/*.csv` and a **cleaning log** (`docs/cleaning_log.csv`) that counts how many rows each fix touched.
 
 ![Biggest problems found](images/cleaning_issues.png)
 
