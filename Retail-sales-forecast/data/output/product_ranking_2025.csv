@@ -1,0 +1,57 @@
+product_code,product_name,category,sales,units,share_pct,cumulative_share_pct,abc_class
+GRO004,Cooking Oil 3L,Groceries,102534.62,788,8.62,8.6,A
+GRO002,Rice 5kg,Groceries,77681.04,708,6.53,15.1,A
+GRO003,Sugar 5kg,Groceries,69023.03,777,5.8,20.9,A
+GRO007,Posho 10kg,Groceries,55775.28,679,4.69,25.6,A
+HOU009,Bed Sheets Set,Household,45464.81,369,3.82,29.5,A
+HOU007,Charcoal Stove,Household,42388.95,295,3.56,33.0,A
+HOU010,Kettle 1.7L,Household,38630.87,236,3.25,36.3,A
+BEV002,Soda 500ml 12pk,Beverages,33305.36,608,2.8,39.1,A
+GRO005,Beans 2kg,Groceries,33291.66,809,2.8,41.9,A
+GRO012,Groundnuts 1kg,Groceries,31541.23,838,2.65,44.5,A
+BEV006,Malt Drink 6pk,Beverages,30858.76,694,2.59,47.1,A
+HOU001,Laundry Detergent 2kg,Household,29994.88,417,2.52,49.6,A
+BEV004,Instant Coffee 200g,Beverages,29302.17,614,2.46,52.1,A
+GRO006,Wheat Flour 2kg,Groceries,27695.65,810,2.33,54.4,A
+GRO001,Maize Flour 2kg,Groceries,23941.75,774,2.01,56.4,A
+DAI006,Powdered Milk 900g,Dairy & Eggs,23619.29,406,1.98,58.4,A
+HOU004,Toilet Paper 10pk,Household,22177.6,462,1.86,60.3,A
+HOU012,Light Bulbs 4pk,Household,21012.88,474,1.77,62.0,A
+BEV008,Drinking Chocolate 500g,Beverages,20610.29,501,1.73,63.8,A
+BEV001,Bottled Water 12pk,Beverages,20002.76,585,1.68,65.4,A
+BEV005,Energy Drink 4pk,Beverages,18925.59,615,1.59,67.0,A
+SNA004,Chocolate Bars 12pk,Snacks,18508.33,388,1.56,68.6,A
+DAI008,UHT Milk 1L 12pk,Dairy & Eggs,18253.63,241,1.53,70.1,A
+DAI007,Ghee 1L,Dairy & Eggs,15949.25,309,1.34,71.5,A
+HOU006,Plastic Basin,Household,15880.58,423,1.33,72.8,A
+PER004,Shampoo 400ml,Personal Care,15589.04,454,1.31,74.1,A
+GRO011,Tea Leaves 250g,Groceries,15586.17,912,1.31,75.4,A
+DAI001,Fresh Milk 5L,Dairy & Eggs,15181.18,365,1.28,76.7,A
+PER003,Body Lotion 400ml,Personal Care,14989.18,395,1.26,78.0,A
+DAI005,Cheese Block 400g,Dairy & Eggs,14413.12,349,1.21,79.2,A
+SNA007,Cashew Nuts 250g,Snacks,13902.38,452,1.17,80.3,B
+HOU003,Bleach 1L,Household,13257.33,554,1.11,81.4,B
+SNA008,Cookies Tin,Snacks,13170.87,323,1.11,82.6,B
+PER005,Deodorant,Personal Care,13055.72,541,1.1,83.7,B
+HOU005,Floor Cleaner 1L,Household,12536.79,410,1.05,84.7,B
+SNA001,Biscuits 12pk,Snacks,12449.66,459,1.05,85.8,B
+DAI002,Yoghurt 500ml 6pk,Dairy & Eggs,11894.83,383,1.0,86.8,B
+DAI003,Eggs Tray (30),Dairy & Eggs,11773.66,311,0.99,87.7,B
+HOU002,Dish Soap 750ml,Household,11130.91,408,0.94,88.7,B
+GRO009,Tomato Paste 400g,Groceries,10935.09,798,0.92,89.6,B
+BEV003,Fruit Juice 1L,Beverages,10310.14,599,0.87,90.5,B
+BEV007,Ginger Tea 20 bags,Beverages,9724.15,707,0.82,91.3,B
+GRO010,Spaghetti 500g,Groceries,9345.29,911,0.79,92.1,B
+HOU008,Mosquito Coil 10pk,Household,9242.6,451,0.78,92.8,B
+PER001,Bath Soap 3pk,Personal Care,9184.47,446,0.77,93.6,B
+DAI004,Butter 500g,Dairy & Eggs,8842.69,324,0.74,94.4,B
+PER006,Sanitary Pads 16pk,Personal Care,7701.42,448,0.65,95.0,B
+PER007,Razor Blades 5pk,Personal Care,7570.54,549,0.64,95.6,C
+SNA006,Sweets Jar,Snacks,7448.42,366,0.63,96.3,C
+PER008,Petroleum Jelly 250ml,Personal Care,7432.32,431,0.62,96.9,C
+HOU011,Broom,Household,6824.43,398,0.57,97.5,C
+GRO008,Salt 1kg,Groceries,6334.52,926,0.53,98.0,C
+SNA002,Crisps 10pk,Snacks,6331.84,265,0.53,98.5,C
+PER002,Toothpaste 150ml,Personal Care,6135.74,446,0.52,99.0,C
+SNA005,Popcorn 6pk,Snacks,5914.24,345,0.5,99.5,C
+SNA003,Peanuts Pack 500g,Snacks,5476.0,324,0.46,100.0,C
