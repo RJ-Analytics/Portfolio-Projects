@@ -152,7 +152,7 @@ Script: `python/01_clean_data.py`. Output: `data/clean/*.csv` and a **cleaning l
 - Category in each order agrees with the product table.
 - I also compared the cleaned file against the "true" values the generator knows. Every date and category matched, and total sales were within 0.03% of the truth. Only the 6 quantities I had to estimate were slightly off. A real analyst cannot do this last check, but it tells me the method works.
 
-### Judgement calls I would explain in an interview
+### Judgement calls
 
 - **Day/month dates.** `04/03/2025` is 4 March in Uganda. If the export came from a US system it would be 3 April, so I would first ask the shop how the till formats dates.
 - **Kept the reported total over my calculated one** when both existed, since the total is what the customer actually paid.
