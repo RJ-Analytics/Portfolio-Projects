@@ -233,13 +233,13 @@ File: `sql/03_analysis_queries.sql` (11 queries). The main ones, and what they s
 
 The **median uplift is 13%**. June looks huge only because the promotion is a four-day weekend, and weekends sell more anyway. Black Friday did nothing, because the rest of November was already busy. These promotions give 8–15% off, so a 13% sales lift may barely pay for the discount. I cannot say more without product costs.
 
-I checked my SQL by recomputing the same numbers in pandas (`python/03_analysis_and_forecast.py`). Monthly totals, category shares, ABC classes and promo uplift all matched.
+I checked my SQL by recomputing the same numbers in pandas (`python/02_analysis_and_forecast.py`). Monthly totals, category shares, ABC classes and promo uplift all matched.
 
 ---
 
 ## 7. Step 5: Forecast January to June 2026
 
-Script: `python/03_analysis_and_forecast.py`.
+Script: `python/02_analysis_and_forecast.py`.
 
 ### Why a simple method
 
