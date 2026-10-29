@@ -339,16 +339,13 @@ Design choices: one blue for the thing to look at, grey for context, brass for t
 ```bash
 pip install -r requirements.txt
 
-python python/01_generate_data.py          # creates data/raw/*.csv  (messy)
-python python/02_clean_data.py             # creates data/clean/*.csv + docs/cleaning_log.csv
-python python/03_analysis_and_forecast.py  # creates data/output/*.csv
-python python/04_charts_and_exports.py     # creates images/*.png + data/output/tableau_data.xlsx
+python python/01_clean_data.py             # creates data/clean/*.csv + docs/cleaning_log.csv
+python python/02_analysis_and_forecast.py  # creates data/output/*.csv
+python python/03_charts_and_exports.py     # creates images/*.png + data/output/tableau_data.xlsx
 ```
-
-The random seed is fixed, so you get the same numbers I quote here.
 
 For MySQL 8: run `sql/01_create_tables.sql`, then `sql/02_load_data.sql` (check the file paths and `local_infile` note inside), then `sql/03_analysis_queries.sql`.
 
 ---
 
-<div align="center"><sub>Rodney J. Mulondo · RJ Analytics · Kampala, Uganda · Synthetic data for portfolio purposes</sub></div>
+<div align="center"><sub>RJ Analytics · Kampala, Uganda</sub></div>
