@@ -1,4 +1,0 @@
-year,revenue,cost_of_sales,operating_expenses,budget_revenue,budget_opex,gross_profit,operating_profit,gross_margin_pct,operating_margin_pct,revenue_growth_pct,revenue_vs_budget_pct,opex_vs_budget_pct
-2023,4063475.0,2208853.0,1404179.0,4034933.0,1397502.0,1854622.0,450443.0,45.6,11.1,,0.7,0.5
-2024,4368341.0,2367939.0,1487255.0,4302816.0,1495328.0,2000402.0,513147.0,45.8,11.7,7.5,1.5,-0.5
-2025,4799998.0,2614298.0,1628783.0,4700000.0,1600000.0,2185700.0,556917.0,45.5,11.6,9.9,2.1,1.8
