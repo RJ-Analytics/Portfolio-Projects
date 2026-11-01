@@ -1,0 +1,5 @@
+method,MAE,MAPE_pct,bias_pct
+1 Naive (repeat June 2025),27829,6.3,-4.3
+2 Same month last year,40280,9.5,-9.5
+3 Straight-line trend only,23297,5.3,-3.7
+4 Trend x seasonal index,6874,1.6,-0.6

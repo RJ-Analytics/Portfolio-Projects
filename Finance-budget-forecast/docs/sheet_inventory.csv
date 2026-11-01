@@ -1,0 +1,38 @@
+workbook,sheet,month,lines_read,status
+accounts_2023.xlsx,Jan,2023-01,14,used
+accounts_2023.xlsx,Feb,2023-02,13,used
+accounts_2023.xlsx,Mar,2023-03,13,used
+accounts_2023.xlsx,Apr,2023-04,13,used
+accounts_2023.xlsx,May,2023-05,15,used
+accounts_2023.xlsx,Jun,2023-06,14,used
+accounts_2023.xlsx,Jul,2023-07,0,empty sheet - month missing
+accounts_2023.xlsx,Aug,2023-08,14,used
+accounts_2023.xlsx,Sept,2023-09,15,used
+accounts_2023.xlsx,Oct,2023-10,14,used
+accounts_2023.xlsx,Nov,2023-11,13,used
+accounts_2023.xlsx,Dec,2023-12,15,used
+accounts_2024.xlsx,Jan-24,2024-01,15,used
+accounts_2024.xlsx,February 2024,2024-02,14,used
+accounts_2024.xlsx,Mar 24,2024-03,14,used
+accounts_2024.xlsx,April 2024,2024-04,13,used
+accounts_2024.xlsx,May 24,2024-05,14,used
+accounts_2024.xlsx,Jun 24,2024-06,13,used
+accounts_2024.xlsx,Jul 24,2024-07,14,used
+accounts_2024.xlsx,Aug-24,2024-08,13,used
+accounts_2024.xlsx,September 2024,2024-09,14,used
+accounts_2024.xlsx,Oct-24,2024-10,14,used
+accounts_2024.xlsx,Oct-24 (2),2024-10,14,duplicate sheet - identical to Oct-24
+accounts_2024.xlsx,Nov 24,2024-11,14,used
+accounts_2024.xlsx,Dec 24,2024-12,14,used
+accounts_2025.xlsx,2025-01,2025-01,15,used
+accounts_2025.xlsx,2025-02,2025-02,14,used
+accounts_2025.xlsx,2025-03,2025-03,14,used
+accounts_2025.xlsx,Apr 2025,2025-04,14,used
+accounts_2025.xlsx,May 2025,2025-05,14,used
+accounts_2025.xlsx,2025-06,2025-06,15,used
+accounts_2025.xlsx,2025-07,2025-07,13,used
+accounts_2025.xlsx,Aug-25,2025-08,14,used
+accounts_2025.xlsx,2025-09,2025-09,15,used
+accounts_2025.xlsx,2025-10,2025-10,15,used
+accounts_2025.xlsx,Nov-25,2025-11,13,used
+accounts_2025.xlsx,Dec-25,2025-12,15,used

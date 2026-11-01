@@ -1,0 +1,13 @@
+line,budget,actual,variance,variance_pct,share_of_net_overspend_pct,status
+Transport,250000.0,265499.0,15499.0,6.2,54.0,Over budget
+Marketing,160000.0,167200.0,7200.0,4.5,25.0,Over budget
+Utilities,96000.0,97345.0,1345.0,1.4,5.0,Over budget
+Office Supplies,36000.0,36433.0,433.0,1.2,2.0,Over budget
+Salaries & Wages,620000.0,627006.0,7006.0,1.1,24.0,Over budget
+Bank Charges,30000.0,30299.0,299.0,1.0,1.0,On budget
+Insurance,48000.0,48000.0,0.0,0.0,0.0,On budget
+Licences & Permits,20000.0,20000.0,0.0,0.0,0.0,On budget
+Rent,240000.0,240000.0,0.0,0.0,0.0,On budget
+Professional Fees,40000.0,38800.0,-1200.0,-3.0,-4.0,Under budget
+Repairs & Maintenance,60000.0,58201.0,-1799.0,-3.0,-6.0,Under budget
+TOTAL OPERATING COSTS,1600000.0,1628783.0,28783.0,1.8,100.0,Over budget
