@@ -1,0 +1,57 @@
+product_code,product_name,category,list_price
+GRO001,Maize Flour 2kg,Groceries,31.5
+GRO002,Rice 5kg,Groceries,112.0
+GRO003,Sugar 5kg,Groceries,91.0
+GRO004,Cooking Oil 3L,Groceries,133.0
+GRO005,Beans 2kg,Groceries,42.0
+GRO006,Wheat Flour 2kg,Groceries,35.0
+GRO007,Posho 10kg,Groceries,84.0
+GRO008,Salt 1kg,Groceries,7.0
+GRO009,Tomato Paste 400g,Groceries,14.0
+GRO010,Spaghetti 500g,Groceries,10.5
+GRO011,Tea Leaves 250g,Groceries,17.5
+GRO012,Groundnuts 1kg,Groceries,38.5
+HOU001,Laundry Detergent 2kg,Household,73.5
+HOU002,Dish Soap 750ml,Household,28.0
+HOU003,Bleach 1L,Household,24.5
+HOU004,Toilet Paper 10pk,Household,49.0
+HOU005,Floor Cleaner 1L,Household,31.5
+HOU006,Plastic Basin,Household,38.5
+HOU007,Charcoal Stove,Household,147.0
+HOU008,Mosquito Coil 10pk,Household,21.0
+HOU009,Bed Sheets Set,Household,126.0
+HOU010,Kettle 1.7L,Household,168.0
+HOU011,Broom,Household,17.5
+HOU012,Light Bulbs 4pk,Household,45.5
+BEV001,Bottled Water 12pk,Beverages,35.0
+BEV002,Soda 500ml 12pk,Beverages,56.0
+BEV003,Fruit Juice 1L,Beverages,17.5
+BEV004,Instant Coffee 200g,Beverages,49.0
+BEV005,Energy Drink 4pk,Beverages,31.5
+BEV006,Malt Drink 6pk,Beverages,45.5
+BEV007,Ginger Tea 20 bags,Beverages,14.0
+BEV008,Drinking Chocolate 500g,Beverages,42.0
+PER001,Bath Soap 3pk,Personal Care,21.0
+PER002,Toothpaste 150ml,Personal Care,14.0
+PER003,Body Lotion 400ml,Personal Care,38.5
+PER004,Shampoo 400ml,Personal Care,35.0
+PER005,Deodorant,Personal Care,24.5
+PER006,Sanitary Pads 16pk,Personal Care,17.5
+PER007,Razor Blades 5pk,Personal Care,14.0
+PER008,Petroleum Jelly 250ml,Personal Care,17.5
+DAI001,Fresh Milk 5L,Dairy & Eggs,42.0
+DAI002,Yoghurt 500ml 6pk,Dairy & Eggs,31.5
+DAI003,Eggs Tray (30),Dairy & Eggs,38.5
+DAI004,Butter 500g,Dairy & Eggs,28.0
+DAI005,Cheese Block 400g,Dairy & Eggs,42.0
+DAI006,Powdered Milk 900g,Dairy & Eggs,59.5
+DAI007,Ghee 1L,Dairy & Eggs,52.5
+DAI008,UHT Milk 1L 12pk,Dairy & Eggs,77.0
+SNA001,Biscuits 12pk,Snacks,28.0
+SNA002,Crisps 10pk,Snacks,24.5
+SNA003,Peanuts Pack 500g,Snacks,17.5
+SNA004,Chocolate Bars 12pk,Snacks,49.0
+SNA005,Popcorn 6pk,Snacks,17.5
+SNA006,Sweets Jar,Snacks,21.0
+SNA007,Cashew Nuts 250g,Snacks,31.5
+SNA008,Cookies Tin,Snacks,42.0
