@@ -1,5 +1,0 @@
-method,MAE,MAPE_pct,bias_pct
-1 Naive (repeat June),19882.0,14.9,-14.4
-2 3-month moving average,25392.0,19.7,-19.7
-3 Same month last year,16624.0,14.4,-14.4
-4 Same month last year x growth,3542.0,3.3,2.1
