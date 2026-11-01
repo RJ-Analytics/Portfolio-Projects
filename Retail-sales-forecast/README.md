@@ -68,7 +68,6 @@ How I decided what counts as a sale: **only orders with status Completed**. Canc
 │   ├── 01_create_tables.sql     <- the data model (keys and relationships)
 │   ├── 02_load_data.sql
 │   └── 03_analysis_queries.sql  <- 11 queries
-├── tableau/TABLEAU_GUIDE.md     <- how I built and published the dashboard
 ├── docs/                        <- data dictionary, cleaning log, site wording
 └── images/
 ```
@@ -302,16 +301,11 @@ I re-fitted the method on all 24 months. The growth rate is 17.9% (2025 sales ÷
 
 ## 8. Step 6: Visualise in Tableau
 
-Full steps, calculated fields and publishing instructions: **[tableau/TABLEAU_GUIDE.md](tableau/TABLEAU_GUIDE.md)**.
-
 In short:
 
 1. Export the final tables from the clean data (`data/output/tableau_data.xlsx`). Tableau Public cannot connect to MySQL, so it reads this workbook.
 2. Build five worksheets: KPI tiles, monthly sales with forecast, category share, busiest days, promotion effect.
 3. Combine them into one 1200 × 800 dashboard.
-4. Publish with **File > Save to Tableau Public** and paste the link into the portfolio site and the repo README.
-
-Design choices: one blue for the thing to look at, grey for context, brass for the forecast. Every chart title states the finding ("Friday and Saturday are the busiest days") rather than just naming the chart. Every bar has its value on it, so nobody has to read an axis.
 
 ---
 
