@@ -1,0 +1,11 @@
+category,products,stock_units,avg_daily_sales,stock_value,below_minimum,overstocked,excess_value,days_of_cover
+Dairy & Eggs,30,6903,767.0,68339250,17,0,0,9.0
+Snacks & Biscuits,30,5728,199.8,18248950,2,11,823150,28.7
+Breakfast Foods,20,4753,156.6,27632300,0,4,473450,30.4
+Cooking Essentials,30,9478,306.8,55370650,3,7,3363250,30.9
+Canned & Packaged,34,6593,195.2,25001555,3,14,2107750,33.8
+Baby & Health,30,3007,80.1,42864100,0,15,4567850,37.6
+Household,30,5507,125.5,20204510,1,18,4404100,43.9
+Personal Care,28,6588,130.7,28840600,1,16,8496850,50.4
+Drinks,36,28451,496.0,79785050,0,36,32063100,57.4
+Grains & Cereals,32,14501,250.1,119114650,0,32,47235400,58.0

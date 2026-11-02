@@ -1,0 +1,41 @@
+category,reason,units,loss_value
+Baby & Health,Count correction,48,592750
+Baby & Health,Damage,34,347800
+Baby & Health,Missing,21,527750
+Baby & Health,Unspecified,8,158000
+Breakfast Foods,Count correction,30,192200
+Breakfast Foods,Damage,76,419600
+Breakfast Foods,Missing,24,151450
+Breakfast Foods,Unspecified,9,60800
+Canned & Packaged,Count correction,58,186560
+Canned & Packaged,Damage,81,289750
+Canned & Packaged,Missing,22,36460
+Canned & Packaged,Unspecified,4,16800
+Cooking Essentials,Count correction,33,251600
+Cooking Essentials,Damage,172,813700
+Cooking Essentials,Missing,5,76750
+Cooking Essentials,Unspecified,20,43750
+Dairy & Eggs,Count correction,42,383300
+Dairy & Eggs,Damage,1531,17326450
+Dairy & Eggs,Expiry,2921,31616600
+Dairy & Eggs,Unspecified,717,6203300
+Drinks,Count correction,46,101100
+Drinks,Damage,256,698700
+Drinks,Missing,111,309750
+Drinks,Unspecified,66,174650
+Grains & Cereals,Count correction,50,295550
+Grains & Cereals,Damage,109,758350
+Grains & Cereals,Missing,50,376150
+Grains & Cereals,Unspecified,9,84950
+Household,Count correction,40,159110
+Household,Damage,56,214690
+Household,Missing,11,45500
+Household,Unspecified,9,45700
+Personal Care,Count correction,44,189650
+Personal Care,Damage,113,474600
+Personal Care,Missing,20,98000
+Personal Care,Unspecified,23,83150
+Snacks & Biscuits,Count correction,62,190550
+Snacks & Biscuits,Damage,167,577650
+Snacks & Biscuits,Missing,92,319100
+Snacks & Biscuits,Unspecified,37,67700
