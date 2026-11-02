@@ -12,7 +12,7 @@
 
 > All data in this project is synthetic.
 
-## The result in 30 seconds
+## Summary in 30 seconds
 
 | | |
 |---|---|
@@ -23,22 +23,9 @@
 | Forecast Jan–Jun 2026 | **2.53M** (range 2.46M–2.59M), +11.6% on the same months of 2025; revenue eases in January and February, then recovers from March |
 | Forecast accuracy | Tested on Jul–Dec 2025 using only earlier data: **1.6%** average error |
 
-## Contents
-
-1. [The brief](#1-the-brief)
-2. [What is in this folder](#2-what-is-in-this-folder)
-3. [Step 1: Look at the raw data](#3-step-1-look-at-the-raw-data)
-4. [Step 2: Clean and combine it](#4-step-2-clean-and-combine-it)
-5. [Step 3: Budget vs actual in Excel](#5-step-3-budget-vs-actual-in-excel)
-6. [Step 4: Forecast revenue](#6-step-4-forecast-revenue-january-to-june-2026)
-7. [Step 5: Visualise in Tableau](#7-step-5-visualise-in-tableau)
-8. [Insights and recommendations](#8-insights-and-recommendations)
-9. [Limits, and what I would do next](#9-limits-and-what-i-would-do-next)
-10. [Run it yourself](#10-run-it-yourself)
-
 ---
 
-## 1. The brief
+## Context
 
 The owner of a small trading business sells to walk-in customers (retail), to other shops (wholesale) and charges delivery fees (services). Every month the bookkeeper fills in a spreadsheet. The owner has three years of these and a budget for each year, but has never put them side by side. They asked:
 
@@ -54,7 +41,7 @@ Definitions I used throughout:
 - **Variance = Actual − Budget.** For a cost, a **positive** variance means overspent.
 - "Costs ran 1.8% over budget" refers to operating costs. Cost of sales moves with sales, so I look at it separately as a margin.
 
-## 2. What is in this folder
+## What is in this folder
 
 ```text
 02-finance-budget-forecast/
@@ -77,7 +64,7 @@ My workflow: **look in Excel, combine and clean in Python, analyse budget vs act
 
 ---
 
-## 3. Step 1: Look at the raw data
+## Looking at the raw data
 
 I opened every workbook and clicked through the sheets before touching anything. Three things stood out immediately: the sheets do not all look the same, the 2023 workbook is in different units, and each sheet carries its own totals.
 
@@ -118,7 +105,7 @@ I opened every workbook and clicked through the sheets before touching anything.
 
 ---
 
-## 4. Step 2: Clean and combine it
+## Cleaning and combining it
 
 Script: `python/01_clean_data.py`. Outputs: `data/clean/accounts_monthly_clean.csv` (36 months × 15 accounts = 540 rows), `monthly_summary.csv`, a **cleaning log** (`docs/cleaning_log.csv`) and a **sheet inventory** (`docs/sheet_inventory.csv`, showing what happened to every sheet).
 
@@ -194,7 +181,7 @@ This keeps the seasonal pattern and quarterly payments (insurance was paid in Ju
 
 ---
 
-## 5. Step 3: Budget vs actual in Excel
+## Budget vs actual in Excel
 
 Workbook: `excel/budget_vs_actual_and_forecast.xlsx`. Every number except the raw inputs is a **live formula** (665 formulas, no errors). Blue text is typed-in input, black is a formula, green is pulled from another sheet, yellow is an assumption you can change.
 
@@ -253,7 +240,7 @@ Revenue beat budget by 100,000, but cost of sales grew faster than sales (54.5% 
 
 ---
 
-## 6. Step 4: Forecast revenue, January to June 2026
+## Forecasting revenue, January to June 2026
 
 Script: `python/02_variance_and_forecast.py`. The same method is in the Excel workbook (`Backtest` and `Forecast_Model` sheets) so you can see every step.
 
@@ -326,13 +313,13 @@ December 2025 was 461,136, so January 2026 drops to about 405k and February is t
 
 ---
 
-## 7. Step 5: Visualise in Tableau
+## Visualisation in Tableau
 
 In short: export the final tables (`data/output/tableau_finance_data.xlsx`), connect Tableau Public to that workbook, build five worksheets (KPI tiles, revenue with forecast and range, costs vs budget by line, running overspend, optional variance heat map), place them on a fixed 1200 × 800 dashboard, then **File > Save to Tableau Public** and paste the link into this README and the portfolio site.
 
 ---
 
-## 8. Insights and recommendations
+## Insights and recommendations
 
 1. **Look hard at transport.** It is 54% of the net overspend, it was over budget in 10 of 12 months, and it was under budget in the two previous years, so something changed in 2025. I would check fuel prices and delivery volumes first. One thing worth testing: wholesale grew from 31% of revenue (2023) to 35% (2025), and wholesale orders are probably delivered. That is a hypothesis to check against delivery records, not something this data proves.
 2. **Put a cap and an approval step on marketing.** It finished 4.5% over, with three heavy months (May, October, November). Tie each month's spend to a named campaign.
@@ -342,7 +329,7 @@ In short: export the final tables (`data/output/tableau_finance_data.xlsx`), con
 6. **Build the 2026 budget from the forecast, not from last year's budget.** Transport and marketing budgets need to grow with volume, and the 2025 overspend suggests the old budgets were too low.
 7. **Fix the monthly accounts template.** One layout, one unit, one list of account names, totals as formulas, and no blank cells (use 0). This project needed 206 account renames, 6 gap repairs and 4 typo corrections, and one month was never filled in.
 
-## 9. Limits, and what I would do next
+## Limits, and what I would do next
 
 - **Synthetic data.** Real accounts have stock write-offs, tax, depreciation and one-off items that I did not model.
 - **One estimated month.** July 2023 was estimated from the next year; I flag it everywhere, but it is not real data.
@@ -352,7 +339,7 @@ In short: export the final tables (`data/output/tableau_finance_data.xlsx`), con
 - **No price/volume split.** I cannot say how much of the transport overspend is higher fuel prices and how much is more trips.
 - **Next:** forecast each revenue stream separately, add a cash-flow view, and test Holt-Winters (a method that updates trend and seasonality as it goes) against this one.
 
-## 10. Run it yourself
+## Run it yourself
 
 ```bash
 pip install -r requirements.txt
