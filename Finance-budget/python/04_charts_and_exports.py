@@ -1,10 +1,3 @@
-"""
-Step 5 - Preview charts and the files I load into Tableau Public.
-
-Reads  : data/clean/*.csv, data/output/*.csv, docs/cleaning_log.csv
-Writes : images/*.png, data/output/tableau_finance_data.xlsx
-Run:  python python/05_charts_and_exports.py
-"""
 from pathlib import Path
 import matplotlib
 matplotlib.use("Agg")
