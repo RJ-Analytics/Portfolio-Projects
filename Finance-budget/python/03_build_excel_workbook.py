@@ -1,11 +1,3 @@
-"""
-Step 4 - Build the Excel workbook: budget vs actual and the forecast model, all with live formulas.
-
-Reads  : data/clean/*.csv, data/output/budget_vs_actual_2025.csv
-Writes : excel/budget_vs_actual_and_forecast.xlsx
-Only the raw inputs (blue) are typed in. Every other number is a formula, so you can change an input and watch the model update.
-Run:  python python/04_build_excel_workbook.py
-"""
 from pathlib import Path
 import pandas as pd
 from openpyxl import Workbook
