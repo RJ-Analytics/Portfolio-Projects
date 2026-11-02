@@ -1,17 +1,3 @@
-"""
-Step 2 - Clean and combine the monthly accounts and budgets with pandas.
-
-Reads  : data/raw/accounts_2023.xlsx, accounts_2024.xlsx, accounts_2025.xlsx, budgets.xlsx
-Writes : data/clean/accounts_monthly_clean.csv   one row per month x account line (36 x 15 = 540 rows)
-         data/clean/monthly_summary.csv          one row per month (revenue, costs, profit, budget)
-         docs/cleaning_log.csv                   every problem found, how many, what I did
-         docs/sheet_inventory.csv                every sheet in every workbook and what became of it
-
-The idea: each monthly sheet reports its own totals. Those totals are my "answer key".
-If the lines I read do not add up to the sheet's own total, something is wrong with a line,
-and the gap tells me what and how big.
-Run:  python python/02_clean_data.py
-"""
 import re
 from pathlib import Path
 import numpy as np
