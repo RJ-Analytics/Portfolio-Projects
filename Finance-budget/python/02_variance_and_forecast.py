@@ -1,10 +1,3 @@
-"""
-Step 3 - Budget vs actual for 2025, then forecast revenue for January-June 2026.
-
-Reads  : data/clean/accounts_monthly_clean.csv, data/clean/monthly_summary.csv
-Writes : data/output/*.csv
-Run:  python python/03_variance_and_forecast.py
-"""
 from pathlib import Path
 import numpy as np
 import pandas as pd
