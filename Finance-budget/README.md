@@ -1,6 +1,6 @@
 <div align="center">
 
-# Project 2 · Finance: where costs ran over budget, and what revenue to expect next
+# Finance: where costs ran over budget, and what revenue to expect next
 
 **Where did spending go over budget in 2025, and how much revenue can the business expect from January to June 2026?**
 
@@ -10,7 +10,7 @@
 
 </div>
 
-> All data in this project is synthetic. I generated three years of monthly accounts for an invented Kampala shop, "Nile View Traders", and made them as messy as the spreadsheets small businesses really keep. Every step below, including the cleaning, is real work on that mess. The generator is `python/01_generate_data.py`.
+> All data in this project is synthetic.
 
 ## The result in 30 seconds
 
@@ -64,13 +64,11 @@ Definitions I used throughout:
 │   ├── clean/                      <- the cleaned tables
 │   └── output/                     <- analysis results, forecast, Tableau files
 ├── python/
-│   ├── 01_generate_data.py         <- creates the synthetic messy workbooks
-│   ├── 02_clean_data.py            <- reads, reconciles and combines them
-│   ├── 03_variance_and_forecast.py
-│   ├── 04_build_excel_workbook.py  <- builds the Excel model (live formulas)
-│   └── 05_charts_and_exports.py
+│   ├── 01_clean_data.py            <- reads, reconciles and combines them
+│   ├── 02_variance_and_forecast.py
+│   ├── 03_build_excel_workbook.py  <- builds the Excel model (live formulas)
+│   └── 04_charts_and_exports.py
 ├── excel/budget_vs_actual_and_forecast.xlsx   <- budget vs actual and the forecast model
-├── tableau/TABLEAU_GUIDE.md        <- how I built and published the dashboard
 ├── docs/                           <- cleaning log, sheet inventory, data dictionary, site wording
 └── images/
 ```
@@ -122,7 +120,7 @@ I opened every workbook and clicked through the sheets before touching anything.
 
 ## 4. Step 2: Clean and combine it
 
-Script: `python/02_clean_data.py`. Outputs: `data/clean/accounts_monthly_clean.csv` (36 months × 15 accounts = 540 rows), `monthly_summary.csv`, a **cleaning log** (`docs/cleaning_log.csv`) and a **sheet inventory** (`docs/sheet_inventory.csv`, showing what happened to every sheet).
+Script: `python/01_clean_data.py`. Outputs: `data/clean/accounts_monthly_clean.csv` (36 months × 15 accounts = 540 rows), `monthly_summary.csv`, a **cleaning log** (`docs/cleaning_log.csv`) and a **sheet inventory** (`docs/sheet_inventory.csv`, showing what happened to every sheet).
 
 ![Problems fixed](images/cleaning_issues.png)
 
@@ -174,7 +172,7 @@ This keeps the seasonal pattern and quarterly payments (insurance was paid in Ju
 - Budget totals recomputed from months.
 - I compared my cleaned figures with the true figures the generator knows. Budgets matched exactly, and real months matched except for rounding in the thousands-based 2023 sheets (at most 50 units on a line).
 
-### Judgement calls I would explain in an interview
+### Judgement calls
 
 - **Totals as an answer key** let me repair blanks and typos with evidence rather than guessing.
 - **Not trusting the budget "Total" column** when it disagreed with its months.
@@ -257,7 +255,7 @@ Revenue beat budget by 100,000, but cost of sales grew faster than sales (54.5% 
 
 ## 6. Step 4: Forecast revenue, January to June 2026
 
-Script: `python/03_variance_and_forecast.py`. The same method is in the Excel workbook (`Backtest` and `Forecast_Model` sheets) so you can see every step.
+Script: `python/02_variance_and_forecast.py`. The same method is in the Excel workbook (`Backtest` and `Forecast_Model` sheets) so you can see every step.
 
 ### The method: straight-line trend × seasonal index
 
@@ -330,11 +328,7 @@ December 2025 was 461,136, so January 2026 drops to about 405k and February is t
 
 ## 7. Step 5: Visualise in Tableau
 
-Full steps, calculated fields and publishing instructions: **[tableau/TABLEAU_GUIDE.md](tableau/TABLEAU_GUIDE.md)**.
-
 In short: export the final tables (`data/output/tableau_finance_data.xlsx`), connect Tableau Public to that workbook, build five worksheets (KPI tiles, revenue with forecast and range, costs vs budget by line, running overspend, optional variance heat map), place them on a fixed 1200 × 800 dashboard, then **File > Save to Tableau Public** and paste the link into this README and the portfolio site.
-
-Design choices: red appears only where money was overspent; blue is actual; brass is the forecast; grey is context. Every chart title states the finding ("Costs finished 1.8% over budget; transport leads") instead of naming the chart.
 
 ---
 
@@ -363,15 +357,14 @@ Design choices: red appears only where money was overspent; blue is actual; bras
 ```bash
 pip install -r requirements.txt
 
-python python/01_generate_data.py          # creates the messy Excel files in data/raw
-python python/02_clean_data.py             # reads, reconciles and combines them
-python python/03_variance_and_forecast.py  # budget vs actual, backtest, forecast
-python python/04_build_excel_workbook.py   # builds excel/budget_vs_actual_and_forecast.xlsx
-python python/05_charts_and_exports.py     # images and the Tableau workbook
+python python/01_clean_data.py             # reads, reconciles and combines them
+python python/02_variance_and_forecast.py  # budget vs actual, backtest, forecast
+python python/03_build_excel_workbook.py   # builds excel/budget_vs_actual_and_forecast.xlsx
+python python/04_charts_and_exports.py     # images and the Tableau workbook
 ```
 
 The random seed is fixed, so you get the same numbers quoted here. After building the Excel workbook, open it once in Excel so that the formula results are calculated and saved (the version in this repo is already calculated).
 
 ---
 
-<div align="center"><sub>Rodney J. Mulondo · RJ Analytics · Kampala, Uganda · Synthetic data for portfolio purposes</sub></div>
+<div align="center"><sub>RJ Analytics · Kampala, Uganda</sub></div>
