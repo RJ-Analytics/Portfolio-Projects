@@ -1,0 +1,301 @@
+product_code,product_name,category,supplier_name,lead_time_days,pack_size,unit_cost,unit_price,current_stock,units_sold_90d,avg_daily_sales,std_daily_sales,days_of_cover,status,safety_stock,reorder_point,below_reorder_point,stockout_before_delivery,projected_stockout_date,stock_value,units_sold_2025,sales_value_2025,cumulative_share_pct,abc_class,suggested_order_units,suggested_order_cost,excess_units,excess_value
+DAI-001,Kisoro Plain Yoghurt 250ml,Dairy & Eggs,Kampala Cash & Carry,1,1,1250,1600,212,2622,29.133333,14.127986,7.3,Below minimum,24.0,54.0,False,False,2026-01-07,265000,9496,15193600,79.0,A,400,500000,0,0
+DAI-002,Kisoro Strawberry Yoghurt 250ml,Dairy & Eggs,Fresh Dairies Ltd,2,12,1550,1900,90,349,3.877778,2.680884,23.2,OK,7.0,15.0,False,False,2026-01-23,139500,1317,2502300,99.4,C,0,0,0,0
+DAI-003,Kisoro Butter 500g,Dairy & Eggs,Fresh Dairies Ltd,2,1,9900,12000,164,2150,23.888889,9.633094,6.9,Below minimum,23.0,71.0,False,False,2026-01-06,1623600,7752,93024000,36.5,A,338,3346200,0,0
+DAI-004,Kisoro Ghee 1L,Dairy & Eggs,Kampala Cash & Carry,1,6,15300,18800,254,3690,41.0,15.841206,6.2,Below minimum,27.0,68.0,False,False,2026-01-06,3886200,12510,235188000,18.0,A,612,9363600,0,0
+DAI-005,Kisoro Cheddar Block 250g,Dairy & Eggs,Fresh Dairies Ltd,2,6,10950,13000,108,457,5.077778,2.728245,21.3,OK,7.0,18.0,False,False,2026-01-21,1182600,1723,22399000,70.2,A,0,0,0,0
+DAI-006,Kisoro Cheddar Block 500g,Dairy & Eggs,Kampala Cash & Carry,1,12,23850,29100,201,3347,37.188889,15.916139,5.4,Below minimum,27.0,65.0,False,False,2026-01-05,4793850,11617,338054700,10.3,A,588,14023800,0,0
+DAI-007,Kisoro Cooking Cream 250ml,Dairy & Eggs,Fresh Dairies Ltd,2,12,4150,5100,84,276,3.066667,2.081486,27.4,OK,5.0,12.0,False,False,2026-01-27,348600,1079,5502900,96.3,C,0,0,0,0
+DAI-008,Kisoro Eggs Tray 30 pcs,Dairy & Eggs,Fresh Dairies Ltd,2,6,9850,12600,209,2565,28.5,11.912839,7.3,Below minimum,28.0,85.0,False,False,2026-01-07,2058650,9112,114811200,33.4,A,390,3841500,0,0
+DAI-009,Kisoro Eggs Half Tray 15 pcs,Dairy & Eggs,Fresh Dairies Ltd,2,12,5100,6400,179,789,8.766667,4.96516,20.4,OK,12.0,30.0,False,False,2026-01-20,912900,2968,18995200,72.6,A,0,0,0,0
+DAI-010,Kisoro Powdered Milk 400g,Dairy & Eggs,Fresh Dairies Ltd,2,1,10500,13100,154,1867,20.744444,9.149889,7.4,Below minimum,22.0,64.0,False,False,2026-01-07,1617000,6711,87914100,39.1,A,282,2961000,0,0
+DAI-011,Kisoro Powdered Milk 900g,Dairy & Eggs,Kampala Cash & Carry,1,6,27650,33500,195,2963,32.922222,13.561535,5.9,Below minimum,23.0,56.0,False,False,2026-01-05,5391750,10557,353659500,5.3,A,498,13769700,0,0
+DAI-012,Lakeside Long-Life Milk 5L,Dairy & Eggs,Fresh Dairies Ltd,2,6,9400,11300,88,452,5.022222,3.147954,17.5,OK,8.0,19.0,False,False,2026-01-17,827200,1782,20136600,71.8,A,0,0,0,0
+DAI-013,Lakeside Plain Yoghurt 1L,Dairy & Eggs,Fresh Dairies Ltd,2,1,4350,5500,225,3530,39.222222,16.902747,5.7,Below minimum,40.0,119.0,False,False,2026-01-05,978750,11635,63992500,46.8,A,599,2605650,0,0
+DAI-014,Lakeside Strawberry Yoghurt 250ml,Dairy & Eggs,Fresh Dairies Ltd,2,1,1450,1800,352,1296,14.4,6.464771,24.4,OK,16.0,45.0,False,False,2026-01-24,510400,4430,7974000,92.4,B,0,0,0,0
+DAI-015,Lakeside Vanilla Yoghurt 250ml,Dairy & Eggs,Fresh Dairies Ltd,2,1,1400,1700,135,2338,25.977778,11.068711,5.2,Below minimum,26.0,78.0,False,False,2026-01-05,189000,8607,14631900,80.8,B,411,575400,0,0
+DAI-016,Lakeside Ghee 500ml,Dairy & Eggs,Fresh Dairies Ltd,2,6,8650,10900,338,3563,39.588889,18.684786,8.5,Below minimum,44.0,124.0,False,False,2026-01-08,2923700,12557,136871300,29.9,A,498,4307700,0,0
+DAI-017,Lakeside Cheese Slices 200g,Dairy & Eggs,Fresh Dairies Ltd,2,6,7450,9000,134,1420,15.777778,6.738749,8.5,Below minimum,16.0,48.0,False,False,2026-01-08,998300,5371,48339000,53.1,A,198,1475100,0,0
+DAI-018,Lakeside Cheddar Block 500g,Dairy & Eggs,Kampala Cash & Carry,1,1,20200,25200,117,1608,17.866667,7.370149,6.5,Below minimum,13.0,31.0,False,False,2026-01-06,2363400,5476,137995200,27.8,A,259,5231800,0,0
+DAI-019,Lakeside Eggs Tray 30 pcs,Dairy & Eggs,Fresh Dairies Ltd,2,6,10050,12400,295,1249,13.877778,6.107332,21.3,OK,15.0,43.0,False,False,2026-01-21,2964750,4114,51013600,50.9,A,0,0,0,0
+DAI-020,Daisy Long-Life Milk 1L,Dairy & Eggs,Fresh Dairies Ltd,2,6,2250,2700,50,216,2.4,1.613148,20.8,OK,4.0,9.0,False,False,2026-01-20,112500,799,2157300,99.6,C,0,0,0,0
+DAI-021,Daisy Long-Life Milk 5L,Dairy & Eggs,Fresh Dairies Ltd,2,6,9600,11800,164,624,6.933333,3.791771,23.7,OK,9.0,23.0,False,False,2026-01-23,1574400,2113,24933400,66.7,A,0,0,0,0
+DAI-022,Daisy UHT Milk 500ml,Dairy & Eggs,Fresh Dairies Ltd,2,12,1450,1800,278,4288,47.644444,19.751439,5.8,Below minimum,47.0,143.0,False,False,2026-01-05,403100,15677,28218600,63.7,A,732,1061400,0,0
+DAI-023,Daisy Vanilla Yoghurt 500ml,Dairy & Eggs,Fresh Dairies Ltd,2,1,2700,3300,175,740,8.222222,4.808181,21.3,OK,12.0,29.0,False,False,2026-01-21,472500,2401,7923300,92.6,B,0,0,0,0
+DAI-024,Daisy Butter 250g,Dairy & Eggs,Kampala Cash & Carry,1,1,5250,6700,600,8702,96.688889,37.824742,6.2,Below minimum,63.0,160.0,False,False,2026-01-06,3150000,31388,210299600,21.2,A,1431,7512750,0,0
+DAI-025,Daisy Ghee 1L,Dairy & Eggs,Fresh Dairies Ltd,2,1,16750,21100,179,830,9.222222,4.548806,19.4,OK,11.0,30.0,False,False,2026-01-19,2998250,3100,65410000,45.9,A,0,0,0,0
+DAI-026,Daisy Cheese Slices 200g,Dairy & Eggs,Fresh Dairies Ltd,2,12,6600,8000,224,2965,32.944444,14.630552,6.8,Below minimum,35.0,101.0,False,False,2026-01-06,1478400,10537,84296000,40.4,A,468,3088800,0,0
+DAI-027,Daisy Cheddar Block 500g,Dairy & Eggs,Fresh Dairies Ltd,2,6,22550,27600,244,1213,13.477778,6.81246,18.1,OK,16.0,43.0,False,False,2026-01-18,5502200,4517,124669200,31.7,A,0,0,0,0
+DAI-028,Daisy Eggs Tray 30 pcs,Dairy & Eggs,Fresh Dairies Ltd,2,6,9700,11500,545,6487,72.077778,28.97276,7.6,Below minimum,68.0,213.0,False,False,2026-01-07,5286500,24743,284544500,14.5,A,972,9428400,0,0
+DAI-029,Daisy Eggs Half Tray 15 pcs,Dairy & Eggs,Fresh Dairies Ltd,2,12,5250,6700,425,4800,53.333333,22.038271,8.0,Below minimum,52.0,159.0,False,False,2026-01-08,2231250,16946,113538200,35.1,A,696,3654000,0,0
+DAI-030,Daisy Powdered Milk 900g,Dairy & Eggs,Fresh Dairies Ltd,2,6,23000,28900,485,1634,18.155556,7.806524,26.7,OK,19.0,56.0,False,False,2026-01-26,11155000,5708,164961200,23.6,A,0,0,0,0
+DRI-001,Pearl Bottled Water 1.5L,Drinks,Pearl Beverages Ltd,3,6,1750,2100,762,1275,14.166667,7.219278,53.8,Overstocked,21.0,64.0,False,False,2026-02-22,1333500,4321,9074100,90.0,B,0,0,266,465500
+DRI-002,Pearl Bottled Water 5L,Drinks,Pearl Beverages Ltd,3,6,3700,4300,755,1126,12.511111,5.788878,60.3,Overstocked,17.0,55.0,False,False,2026-03-01,2793500,3990,17157000,76.4,A,0,0,317,1172900
+DRI-003,Pearl Orange Soda 2L,Drinks,Pearl Beverages Ltd,3,12,3600,4200,494,886,9.844444,5.090001,50.2,Overstocked,15.0,45.0,False,False,2026-02-19,1778400,3045,12789000,83.7,B,0,0,149,536400
+DRI-004,Pearl Lemon Soda 300ml,Drinks,Pearl Beverages Ltd,3,12,1000,1200,605,1314,14.6,7.455938,41.4,Overstocked,22.0,66.0,False,False,2026-02-10,605000,4637,5564400,96.2,C,0,0,94,94000
+DRI-005,Pearl Lemon Soda 500ml,Drinks,Pearl Beverages Ltd,3,24,1500,1800,316,593,6.588889,4.154041,48.0,Overstocked,12.0,32.0,False,False,2026-02-17,474000,2097,3774600,98.5,C,0,0,85,127500
+DRI-006,Pearl Lemon Soda 2L,Drinks,Pearl Beverages Ltd,3,24,3350,3900,568,778,8.644444,5.06433,65.7,Overstocked,15.0,41.0,False,False,2026-03-06,1902800,2883,11243700,86.1,B,0,0,265,887750
+DRI-007,Pearl Mango Juice 500ml,Drinks,Pearl Beverages Ltd,3,6,3400,3900,692,805,8.944444,5.953681,77.4,Overstocked,18.0,45.0,False,False,2026-03-18,2352800,2860,11154000,86.8,B,0,0,378,1285200
+DRI-008,Pearl Passion Juice 1L,Drinks,Pearl Beverages Ltd,3,12,5100,5900,532,777,8.633333,4.575091,61.6,Overstocked,14.0,40.0,False,False,2026-03-02,2713200,2891,17056900,76.7,A,0,0,229,1167900
+DRI-009,Pearl Energy Drink 500ml,Drinks,Pearl Beverages Ltd,3,24,3700,4400,1319,2060,22.888889,11.513006,57.6,Overstocked,33.0,102.0,False,False,2026-02-26,4880300,7583,33365200,61.1,A,0,0,517,1912900
+DRI-010,Pearl Ginger Beer 500ml,Drinks,Pearl Beverages Ltd,3,6,1550,1900,297,665,7.388889,4.3594,40.2,Overstocked,13.0,36.0,False,False,2026-02-09,460350,2447,4649300,97.2,C,0,0,38,58900
+DRI-011,Pearl Sports Drink 500ml,Drinks,Kampala Cash & Carry,1,6,2600,3100,529,682,7.577778,4.178537,69.8,Overstocked,7.0,15.0,False,False,2026-03-10,1375400,2350,7285000,93.8,B,0,0,263,683800
+DRI-012,Pearl Iced Tea 500ml,Drinks,Pearl Beverages Ltd,3,12,2100,2600,651,734,8.155556,4.326327,79.8,Overstocked,13.0,38.0,False,False,2026-03-20,1367100,2538,6598800,94.5,B,0,0,365,766500
+DRI-013,Savanna Bottled Water 500ml,Drinks,Pearl Beverages Ltd,3,6,900,1100,690,1163,12.922222,6.283969,53.4,Overstocked,18.0,57.0,False,False,2026-02-22,621000,3973,4370300,97.6,C,0,0,237,213300
+DRI-014,Savanna Bottled Water 1.5L,Drinks,Kampala Cash & Carry,1,12,1650,2000,1856,2820,31.333333,13.381188,59.2,Overstocked,23.0,55.0,False,False,2026-02-28,3062400,9932,19864000,72.3,A,0,0,759,1252350
+DRI-015,Savanna Bottled Water 5L,Drinks,Pearl Beverages Ltd,3,12,4050,4900,1154,1483,16.477778,7.42941,70.0,Overstocked,22.0,72.0,False,False,2026-03-11,4673700,5367,26298300,64.4,A,0,0,577,2336850
+DRI-016,Savanna Cola Soda 300ml,Drinks,Kampala Cash & Carry,1,6,950,1100,254,436,4.844444,2.668632,52.4,Overstocked,5.0,10.0,False,False,2026-02-21,241300,1635,1798500,99.7,C,0,0,84,79800
+DRI-017,Savanna Cola Soda 500ml,Drinks,Pearl Beverages Ltd,3,6,1500,1700,277,615,6.833333,3.288557,40.5,Overstocked,10.0,31.0,False,False,2026-02-09,415500,2223,3779100,98.4,C,0,0,37,55500
+DRI-018,Savanna Cola Soda 2L,Drinks,Pearl Beverages Ltd,3,12,3300,4100,612,826,9.177778,4.814719,66.7,Overstocked,14.0,42.0,False,False,2026-03-07,2019600,2926,11996600,84.6,B,0,0,290,957000
+DRI-019,Savanna Orange Soda 500ml,Drinks,Pearl Beverages Ltd,3,24,1500,1800,659,938,10.422222,4.985322,63.2,Overstocked,15.0,47.0,False,False,2026-03-04,988500,3445,6201000,94.8,B,0,0,294,441000
+DRI-020,Savanna Orange Soda 2L,Drinks,Pearl Beverages Ltd,3,12,3550,4100,1757,2706,30.066667,13.966895,58.4,Overstocked,40.0,131.0,False,False,2026-02-27,6237350,9565,39216500,56.8,A,0,0,704,2499200
+DRI-021,Savanna Lemon Soda 500ml,Drinks,Pearl Beverages Ltd,3,6,1600,1900,1064,2497,27.744444,11.012313,38.4,Overstocked,32.0,116.0,False,False,2026-02-07,1702400,8697,16524300,76.9,A,0,0,92,147200
+DRI-022,Savanna Lemon Soda 2L,Drinks,Kampala Cash & Carry,1,12,3200,3800,933,1867,20.744444,10.236047,45.0,Overstocked,17.0,38.0,False,False,2026-02-14,2985600,6748,25642400,64.8,A,0,0,206,659200
+DRI-023,Savanna Passion Juice 500ml,Drinks,Pearl Beverages Ltd,3,12,3150,3700,2825,3237,35.966667,13.725601,78.5,Overstocked,40.0,148.0,False,False,2026-03-19,8898750,11733,43412100,53.7,A,0,0,1566,4932900
+DRI-024,Savanna Passion Juice 1L,Drinks,Pearl Beverages Ltd,3,12,4500,5600,1053,1846,20.511111,9.638691,51.3,Overstocked,28.0,90.0,False,False,2026-02-20,4738500,6426,35985600,59.0,A,0,0,335,1507500
+DRI-025,Savanna Sports Drink 500ml,Drinks,Pearl Beverages Ltd,3,12,2350,2900,1009,2070,23.0,10.154979,43.9,Overstocked,30.0,99.0,False,False,2026-02-12,2371150,6966,20201400,71.5,A,0,0,204,479400
+DRI-026,Zest Bottled Water 500ml,Drinks,Pearl Beverages Ltd,3,6,900,1100,519,608,6.755556,3.918585,76.8,Overstocked,12.0,33.0,False,False,2026-03-17,467100,2157,2372700,99.5,C,0,0,282,253800
+DRI-027,Zest Bottled Water 5L,Drinks,Kampala Cash & Carry,1,12,3300,4100,450,749,8.322222,4.84786,54.1,Overstocked,8.0,17.0,False,False,2026-02-23,1485000,2704,11086400,86.9,B,0,0,158,521400
+DRI-028,Zest Cola Soda 500ml,Drinks,Pearl Beverages Ltd,3,6,1550,1800,625,1313,14.588889,7.297675,42.8,Overstocked,21.0,65.0,False,False,2026-02-11,968750,4637,8346600,91.8,B,0,0,114,176700
+DRI-029,Zest Cola Soda 2L,Drinks,Pearl Beverages Ltd,3,24,3100,3600,696,827,9.188889,4.271395,75.7,Overstocked,13.0,41.0,False,False,2026-03-16,2157600,2946,10605600,87.4,B,0,0,374,1159400
+DRI-030,Zest Orange Soda 300ml,Drinks,Pearl Beverages Ltd,3,6,1000,1200,378,650,7.222222,3.988122,52.3,Overstocked,12.0,34.0,False,False,2026-02-21,378000,2346,2815200,99.2,C,0,0,125,125000
+DRI-031,Zest Orange Soda 500ml,Drinks,Pearl Beverages Ltd,3,6,1450,1800,372,627,6.966667,3.718916,53.4,Overstocked,11.0,32.0,False,False,2026-02-22,539400,2334,4201200,97.9,C,0,0,128,185600
+DRI-032,Zest Mango Juice 500ml,Drinks,Pearl Beverages Ltd,3,12,2800,3500,1314,1681,18.677778,10.365053,70.4,Overstocked,30.0,87.0,False,False,2026-03-11,3679200,5862,20517000,71.2,A,0,0,660,1848000
+DRI-033,Zest Mango Juice 1L,Drinks,Pearl Beverages Ltd,3,12,5100,6300,646,1153,12.811111,6.366864,50.4,Overstocked,19.0,58.0,False,False,2026-02-19,3294600,3942,24834600,67.1,A,0,0,197,1004700
+DRI-034,Zest Passion Juice 1L,Drinks,Pearl Beverages Ltd,3,24,5100,6300,740,1277,14.188889,6.646608,52.2,Overstocked,19.0,62.0,False,False,2026-02-21,3774000,4520,28476000,62.8,A,0,0,243,1239300
+DRI-035,Zest Ginger Beer 500ml,Drinks,Pearl Beverages Ltd,3,12,1850,2200,878,1164,12.933333,5.941286,67.9,Overstocked,17.0,56.0,False,False,2026-03-08,1624300,4213,9268600,89.6,B,0,0,425,786250
+DRI-036,Zest Sports Drink 500ml,Drinks,Kampala Cash & Carry,1,6,2500,2900,170,392,4.355556,2.404636,39.0,Overstocked,4.0,9.0,False,False,2026-02-08,425000,1349,3912100,98.3,C,0,0,17,42500
+GRA-001,Nile Maize Flour 5kg,Grains & Cereals,Nile Grain Millers,5,10,12850,14600,445,698,7.755556,3.866628,57.4,Overstocked,15.0,54.0,False,False,2026-02-26,5718250,2509,36631400,58.5,A,0,0,173,2223050
+GRA-002,Nile Posho 10kg,Grains & Cereals,Nile Grain Millers,5,5,21400,24200,186,295,3.277778,2.218552,56.7,Overstocked,9.0,26.0,False,False,2026-02-25,3980400,1109,26837800,64.1,A,0,0,71,1519400
+GRA-003,Nile Rice 5kg,Grains & Cereals,Nile Grain Millers,5,5,20000,22800,513,848,9.422222,4.889746,54.4,Overstocked,19.0,67.0,False,False,2026-02-23,10260000,3365,76722000,43.9,A,0,0,183,3660000
+GRA-004,Nile Wheat Flour 1kg,Grains & Cereals,Lakeview Wholesale,6,5,3050,3600,397,494,5.488889,3.532337,72.3,Overstocked,15.0,48.0,False,False,2026-03-13,1210850,1806,6501600,94.6,B,0,0,204,622200
+GRA-005,Nile Millet Flour 1kg,Grains & Cereals,Kampala Cash & Carry,1,5,4000,4700,225,316,3.511111,2.264749,64.1,Overstocked,4.0,8.0,False,False,2026-03-05,900000,1199,5635300,95.8,C,0,0,102,408000
+GRA-006,Nile Sorghum Flour 1kg,Grains & Cereals,Nile Grain Millers,5,5,3850,4400,38,84,0.933333,1.187955,40.7,Overstocked,5.0,10.0,False,False,2026-02-09,146300,293,1289200,99.9,C,0,0,5,19250
+GRA-007,Nile Oats 500g,Grains & Cereals,Nile Grain Millers,5,12,5600,6500,656,976,10.844444,5.291314,60.5,Overstocked,20.0,75.0,False,False,2026-03-01,3673600,3432,22308000,70.5,A,0,0,276,1545600
+GRA-008,Nile Spaghetti 500g,Grains & Cereals,Nile Grain Millers,5,12,2600,3100,209,278,3.088889,2.031463,67.7,Overstocked,8.0,24.0,False,False,2026-03-08,543400,984,3050400,99.0,C,0,0,100,260000
+GRA-009,Nile Beans 1kg,Grains & Cereals,Lakeview Wholesale,6,5,5200,6000,363,534,5.933333,3.082389,61.2,Overstocked,13.0,49.0,False,False,2026-03-02,1887600,1951,11706000,84.7,B,0,0,155,806000
+GRA-010,Nile Cassava Flour 1kg,Grains & Cereals,Nile Grain Millers,5,5,3200,3700,235,359,3.988889,2.559382,58.9,Overstocked,10.0,30.0,False,False,2026-02-27,752000,1355,5013500,96.8,C,0,0,95,304000
+GRA-011,Golden Mill Maize Flour 5kg,Grains & Cereals,Nile Grain Millers,5,5,12150,14000,2141,2774,30.822222,13.295752,69.5,Overstocked,50.0,205.0,False,False,2026-03-10,26013150,10302,144228000,25.8,A,0,0,1062,12903300
+GRA-012,Golden Mill Posho 10kg,Grains & Cereals,Nile Grain Millers,5,12,22950,27200,185,251,2.788889,1.985874,66.3,Overstocked,8.0,22.0,False,False,2026-03-07,4245750,838,22793600,69.5,A,0,0,87,1996650
+GRA-013,Golden Mill Rice 2kg,Grains & Cereals,Nile Grain Millers,5,1,8400,9800,216,285,3.166667,1.98449,68.2,Overstocked,8.0,24.0,False,False,2026-03-09,1814400,1018,9976400,88.2,B,0,0,105,882000
+GRA-014,Golden Mill Rice 5kg,Grains & Cereals,Nile Grain Millers,5,12,18100,20800,247,390,4.333333,2.816484,57.0,Overstocked,11.0,33.0,False,False,2026-02-26,4470700,1375,28600000,62.4,A,0,0,95,1719500
+GRA-015,Golden Mill Wheat Flour 2kg,Grains & Cereals,Nile Grain Millers,5,10,6300,7500,349,543,6.033333,3.282401,57.8,Overstocked,13.0,44.0,False,False,2026-02-26,2198700,1990,14925000,79.9,A,0,0,137,863100
+GRA-016,Golden Mill Millet Flour 1kg,Grains & Cereals,Nile Grain Millers,5,5,4200,4800,216,509,5.655556,3.215696,38.2,Overstocked,12.0,41.0,False,False,2026-02-07,907200,1649,7915200,92.8,B,0,0,18,75600
+GRA-017,Golden Mill Sorghum Flour 1kg,Grains & Cereals,Nile Grain Millers,5,10,4100,4800,531,658,7.311111,3.882095,72.6,Overstocked,15.0,52.0,False,False,2026-03-13,2177100,2401,11524800,85.6,B,0,0,275,1127500
+GRA-018,Golden Mill Macaroni 500g,Grains & Cereals,Nile Grain Millers,5,12,2900,3400,253,319,3.544444,2.694819,71.4,Overstocked,10.0,28.0,False,False,2026-03-12,733700,1150,3910000,98.3,C,0,0,128,371200
+GRA-019,Golden Mill Beans 1kg,Grains & Cereals,Kampala Cash & Carry,1,12,4350,5200,450,1001,11.122222,5.962105,40.5,Overstocked,10.0,22.0,False,False,2026-02-09,1957500,3598,18709600,73.2,A,0,0,60,261000
+GRA-020,Golden Mill Cassava Flour 1kg,Grains & Cereals,Nile Grain Millers,5,10,3800,4500,323,524,5.822222,3.413713,55.5,Overstocked,13.0,43.0,False,False,2026-02-24,1227400,1948,8766000,90.6,B,0,0,119,452200
+GRA-021,Golden Mill Porridge Mix 500g,Grains & Cereals,Lakeview Wholesale,6,10,4750,5600,596,748,8.311111,3.984928,71.7,Overstocked,17.0,67.0,False,False,2026-03-12,2831000,2712,15187200,79.2,A,0,0,305,1448750
+GRA-022,Harvest Maize Flour 1kg,Grains & Cereals,Kampala Cash & Carry,1,5,2550,2900,349,544,6.044444,3.256493,57.7,Overstocked,6.0,13.0,False,False,2026-02-26,889950,1886,5469400,96.5,C,0,0,137,349350
+GRA-023,Harvest Maize Flour 2kg,Grains & Cereals,Nile Grain Millers,5,12,5550,6400,409,721,8.011111,4.657951,51.1,Overstocked,18.0,59.0,False,False,2026-02-20,2269950,2501,16006400,77.2,A,0,0,128,710400
+GRA-024,Harvest Maize Flour 5kg,Grains & Cereals,Lakeview Wholesale,6,5,11350,13400,846,1025,11.388889,5.20953,74.3,Overstocked,22.0,91.0,False,False,2026-03-15,9602100,3651,48923400,51.7,A,0,0,447,5073450
+GRA-025,Harvest Rice 2kg,Grains & Cereals,Nile Grain Millers,5,10,8200,9500,416,661,7.344444,3.547942,56.6,Overstocked,14.0,51.0,False,False,2026-02-25,3411200,2387,22676500,69.8,A,0,0,158,1295600
+GRA-026,Harvest Rice 5kg,Grains & Cereals,Nile Grain Millers,5,10,18300,21700,577,1155,12.833333,6.276852,45.0,Overstocked,24.0,89.0,False,False,2026-02-14,10559100,3719,80702300,41.6,A,0,0,127,2324100
+GRA-027,Harvest Wheat Flour 1kg,Grains & Cereals,Nile Grain Millers,5,1,3250,3700,1070,1297,14.411111,6.604211,74.2,Overstocked,25.0,98.0,False,False,2026-03-15,3477500,4316,15969200,77.4,A,0,0,565,1836250
+GRA-028,Harvest Wheat Flour 2kg,Grains & Cereals,Nile Grain Millers,5,10,5600,6500,302,649,7.211111,4.117637,41.9,Overstocked,16.0,53.0,False,False,2026-02-10,1691200,2220,14430000,81.2,B,0,0,49,274400
+GRA-029,Harvest Oats 500g,Grains & Cereals,Nile Grain Millers,5,5,5400,6300,137,273,3.033333,2.179836,45.2,Overstocked,9.0,25.0,False,False,2026-02-14,739800,973,6129900,95.0,B,0,0,30,162000
+GRA-030,Harvest Beans 1kg,Grains & Cereals,Lakeview Wholesale,6,1,4850,5500,519,959,10.655556,5.234203,48.7,Overstocked,22.0,86.0,False,False,2026-02-17,2517150,3336,18348000,75.1,A,0,0,146,708100
+GRA-031,Harvest Beans 2kg,Grains & Cereals,Nile Grain Millers,5,12,9550,10700,438,954,10.6,5.254853,41.3,Overstocked,20.0,73.0,False,False,2026-02-10,4182900,3298,35288600,60.0,A,0,0,67,639850
+GRA-032,Harvest Cassava Flour 1kg,Grains & Cereals,Nile Grain Millers,5,5,3200,3700,664,1389,15.433333,8.41621,43.0,Overstocked,32.0,110.0,False,False,2026-02-12,2124800,4968,18381600,74.8,A,0,0,123,393600
+COO-001,Savannah Cooking Oil 5L,Cooking Essentials,Savannah Oils & Spices,4,12,28350,31800,217,486,5.4,3.334532,40.2,Overstocked,12.0,34.0,False,False,2026-02-09,6151950,1661,52819800,50.2,A,0,0,28,793800
+COO-002,Savannah Sugar 2kg,Cooking Essentials,Savannah Oils & Spices,4,6,7150,8500,223,527,5.855556,3.472399,38.1,Overstocked,12.0,36.0,False,False,2026-02-07,1594450,1817,15444500,78.6,A,0,0,18,128700
+COO-003,Savannah Sugar 5kg,Cooking Essentials,Savannah Oils & Spices,4,12,16950,20200,278,753,8.366667,4.280738,33.2,OK,15.0,49.0,False,False,2026-02-02,4712100,2667,53873400,49.4,A,0,0,0,0
+COO-004,Savannah Salt 500g,Cooking Essentials,Savannah Oils & Spices,4,12,950,1100,48,166,1.844444,1.405536,26.0,OK,5.0,13.0,False,False,2026-01-26,45600,541,595100,100.0,C,0,0,0,0
+COO-005,Savannah Salt 1kg,Cooking Essentials,Savannah Oils & Spices,4,12,1750,2000,444,1198,13.311111,7.872073,33.4,OK,26.0,80.0,False,False,2026-02-02,777000,4282,8564000,91.5,B,0,0,0,0
+COO-006,Savannah Tomato Paste 70g,Cooking Essentials,Savannah Oils & Spices,4,12,850,1000,85,204,2.266667,1.834746,37.5,Overstocked,7.0,17.0,False,False,2026-02-06,72250,730,730000,100.0,C,0,0,5,4250
+COO-007,Savannah Pilau Masala 100g,Cooking Essentials,Savannah Oils & Spices,4,6,2550,2900,100,478,5.311111,3.067204,18.8,OK,11.0,33.0,False,False,2026-01-18,255000,1665,4828500,97.0,C,0,0,0,0
+COO-008,Savannah Baking Powder 100g,Cooking Essentials,Savannah Oils & Spices,4,6,2000,2400,401,1149,12.766667,6.253179,31.4,OK,21.0,73.0,False,False,2026-01-31,802000,4090,9816000,88.5,B,0,0,0,0
+COO-009,Savannah Vinegar 500ml,Cooking Essentials,Savannah Oils & Spices,4,12,2200,2600,254,941,10.455556,5.380283,24.3,OK,18.0,60.0,False,False,2026-01-24,558800,3248,8444800,91.6,B,0,0,0,0
+COO-010,Savannah Coffee Powder 200g,Cooking Essentials,Savannah Oils & Spices,4,6,8350,10100,393,1304,14.488889,7.429435,27.1,OK,25.0,83.0,False,False,2026-01-27,3281550,4808,48560800,52.4,A,0,0,0,0
+COO-011,Savannah Honey 500g,Cooking Essentials,Savannah Oils & Spices,4,12,12950,14800,91,262,2.911111,1.998001,31.3,OK,7.0,19.0,False,False,2026-01-31,1178450,981,14518800,81.0,B,0,0,0,0
+COO-012,Sunpure Cooking Oil 3L,Cooking Essentials,Savannah Oils & Spices,4,6,14650,17200,414,1095,12.166667,5.440691,34.0,OK,18.0,67.0,False,False,2026-02-03,6065100,4110,70692000,44.9,A,0,0,0,0
+COO-013,Sunpure Sugar 1kg,Cooking Essentials,Savannah Oils & Spices,4,12,3900,4400,113,297,3.3,2.572325,34.2,OK,9.0,23.0,False,False,2026-02-03,440700,1071,4712400,97.1,C,0,0,0,0
+COO-014,Sunpure Sugar 2kg,Cooking Essentials,Savannah Oils & Spices,4,6,7850,9300,633,1267,14.077778,7.178663,45.0,Overstocked,24.0,81.0,False,False,2026-02-14,4969050,4463,41505900,55.6,A,0,0,140,1099000
+COO-015,Sunpure Salt 500g,Cooking Essentials,Lakeview Wholesale,6,6,1050,1200,133,532,5.911111,3.157458,22.5,OK,13.0,49.0,False,False,2026-01-22,139650,1725,2070000,99.6,C,0,0,0,0
+COO-016,Sunpure Beef Stock Cubes 20pk,Cooking Essentials,Lakeview Wholesale,6,6,2750,3200,1802,3635,40.388889,18.173134,44.6,Overstocked,74.0,317.0,False,False,2026-02-13,4955500,12477,39926400,56.2,A,0,0,388,1067000
+COO-017,Sunpure Curry Powder 100g,Cooking Essentials,Savannah Oils & Spices,4,6,2000,2300,433,1214,13.488889,5.947796,32.1,OK,20.0,74.0,False,False,2026-02-01,866000,4239,9749700,88.8,B,0,0,0,0
+COO-018,Sunpure Black Pepper 50g,Cooking Essentials,Lakeview Wholesale,6,6,2950,3600,84,339,3.766667,2.669217,22.3,OK,11.0,34.0,False,False,2026-01-22,247800,1176,4233600,97.8,C,0,0,0,0
+COO-019,Sunpure Baking Powder 100g,Cooking Essentials,Savannah Oils & Spices,4,6,2100,2400,313,916,10.177778,4.819384,30.8,OK,16.0,57.0,False,False,2026-01-30,657300,3285,7884000,92.9,B,0,0,0,0
+COO-020,Sunpure Tea Leaves 250g,Cooking Essentials,Savannah Oils & Spices,4,12,4900,5500,348,841,9.344444,5.030605,37.2,Overstocked,17.0,55.0,False,False,2026-02-06,1705200,2857,15713500,78.1,A,0,0,20,98000
+COO-021,Sunpure Honey 500g,Cooking Essentials,Kampala Cash & Carry,1,12,12350,14300,486,1715,19.055556,9.147187,25.5,OK,16.0,36.0,False,False,2026-01-25,6002100,6169,88216700,37.8,A,0,0,0,0
+COO-022,Mama's Cooking Oil 3L,Cooking Essentials,Savannah Oils & Spices,4,6,14750,17700,33,660,7.333333,3.720577,4.5,Below minimum,13.0,43.0,True,False,2026-01-04,486750,2362,41807400,55.0,A,126,1858500,0,0
+COO-023,Mama's Sugar 5kg,Cooking Essentials,Savannah Oils & Spices,4,6,18200,21900,178,672,7.466667,4.017378,23.8,OK,14.0,44.0,False,False,2026-01-23,3239600,2543,55691700,48.6,A,0,0,0,0
+COO-024,Mama's Tomato Paste 400g,Cooking Essentials,Savannah Oils & Spices,4,6,3750,4400,35,724,8.044444,4.506951,4.4,Below minimum,15.0,48.0,True,False,2026-01-04,131250,2407,10590800,87.6,B,138,517500,0,0
+COO-025,Mama's Beef Stock Cubes 20pk,Cooking Essentials,Savannah Oils & Spices,4,6,2700,3200,805,2309,25.655556,10.788218,31.4,OK,36.0,139.0,False,False,2026-01-31,2173500,7920,25344000,65.2,A,0,0,0,0
+COO-026,Mama's Black Pepper 50g,Cooking Essentials,Savannah Oils & Spices,4,12,3000,3500,384,1352,15.022222,6.846598,25.6,OK,23.0,84.0,False,False,2026-01-25,1152000,4953,17335500,76.2,A,0,0,0,0
+COO-027,Mama's Baking Powder 100g,Cooking Essentials,Kampala Cash & Carry,1,12,1900,2300,109,876,9.733333,4.718598,11.2,Below minimum,8.0,18.0,False,False,2026-01-11,207100,3019,6943700,93.9,B,96,182400,0,0
+COO-028,Mama's Vinegar 500ml,Cooking Essentials,Savannah Oils & Spices,4,12,2000,2400,379,1080,12.0,5.628978,31.6,OK,19.0,67.0,False,False,2026-01-31,758000,3757,9016800,90.2,B,0,0,0,0
+COO-029,Mama's Tea Leaves 250g,Cooking Essentials,Savannah Oils & Spices,4,12,4400,5200,71,192,2.133333,1.663893,33.3,OK,6.0,15.0,False,False,2026-02-02,312400,699,3634800,98.5,C,0,0,0,0
+COO-030,Mama's Coffee Powder 200g,Cooking Essentials,Savannah Oils & Spices,4,6,7500,8800,191,432,4.8,2.661418,39.8,Overstocked,9.0,29.0,False,False,2026-02-08,1432500,1574,13851200,82.5,B,0,0,23,172500
+CAN-001,Eastern Sardines 125g,Canned & Packaged,Lakeview Wholesale,6,24,3000,3600,71,293,3.255556,2.112356,21.8,OK,9.0,29.0,False,False,2026-01-21,213000,1185,4266000,97.7,C,0,0,0,0
+CAN-002,Eastern Chopped Tomatoes 400g,Canned & Packaged,Lakeview Wholesale,6,6,3500,4200,208,683,7.588889,3.97434,27.4,OK,17.0,63.0,False,False,2026-01-27,728000,2454,10306800,87.9,B,0,0,0,0
+CAN-003,Eastern Peanut Butter 400g,Canned & Packaged,Lakeview Wholesale,6,6,6100,7600,193,510,5.666667,2.784387,34.1,OK,12.0,46.0,False,False,2026-02-03,1177300,1767,13429200,82.7,B,0,0,0,0
+CAN-004,Eastern Instant Noodles 70g,Canned & Packaged,Lakeview Wholesale,6,24,750,1000,409,906,10.066667,4.889337,40.6,Overstocked,20.0,81.0,False,False,2026-02-09,306750,3233,3233000,98.9,C,0,0,56,42000
+CAN-005,Eastern Instant Noodles 5pk,Canned & Packaged,Lakeview Wholesale,6,12,3200,4100,219,416,4.622222,3.44647,47.4,Overstocked,14.0,42.0,False,False,2026-02-16,700800,1470,6027000,95.2,C,0,0,57,182400
+CAN-006,Eastern Soup Mix 60g,Canned & Packaged,Lakeview Wholesale,6,12,1350,1600,22,365,4.055556,2.225294,5.4,Below minimum,9.0,34.0,True,True,2026-01-05,29700,1414,2262400,99.5,C,72,97200,0,0
+CAN-007,Eastern Coconut Milk 400ml,Canned & Packaged,Lakeview Wholesale,6,6,4100,5300,216,461,5.122222,3.15455,42.2,Overstocked,13.0,44.0,False,False,2026-02-11,885600,1573,8336900,92.0,B,0,0,36,147600
+CAN-008,Eastern Evaporated Milk 410g,Canned & Packaged,Lakeview Wholesale,6,24,3250,4200,363,932,10.355556,5.028707,35.1,Overstocked,21.0,84.0,False,False,2026-02-04,1179750,3545,14889000,80.4,B,0,0,0,0
+CAN-009,Eastern Custard Powder 250g,Canned & Packaged,Lakeview Wholesale,6,24,3500,4500,239,513,5.7,3.429712,41.9,Overstocked,14.0,49.0,False,False,2026-02-10,836500,1830,8235000,92.1,B,0,0,39,136500
+CAN-010,Lakeview Baked Beans 400g,Canned & Packaged,Kampala Cash & Carry,1,12,3255,3900,41,159,1.766667,1.635629,23.2,OK,3.0,5.0,False,False,2026-01-23,133455,529,2063100,99.7,C,0,0,0,0
+CAN-011,Lakeview Sweetcorn 400g,Canned & Packaged,Kampala Cash & Carry,1,12,3750,4700,31,132,1.466667,1.282554,21.1,OK,3.0,5.0,False,False,2026-01-21,116250,484,2274800,99.5,C,0,0,0,0
+CAN-012,Lakeview Tuna 185g,Canned & Packaged,Lakeview Wholesale,6,24,5400,6600,461,1009,11.211111,5.020172,41.1,Overstocked,21.0,89.0,False,False,2026-02-10,2489400,3782,24961200,66.3,A,0,0,68,367200
+CAN-013,Lakeview Sardines 125g,Canned & Packaged,Kampala Cash & Carry,1,6,3200,3800,74,248,2.755556,1.990489,26.9,OK,4.0,7.0,False,False,2026-01-26,236800,871,3309800,98.8,C,0,0,0,0
+CAN-014,Lakeview Chopped Tomatoes 400g,Canned & Packaged,Lakeview Wholesale,6,24,3500,4500,61,141,1.566667,1.227494,38.9,Overstocked,5.0,15.0,False,False,2026-02-07,213500,599,2695500,99.3,C,0,0,6,21000
+CAN-015,Lakeview Peanut Butter 400g,Canned & Packaged,Lakeview Wholesale,6,12,6250,7600,29,277,3.077778,2.3186,9.4,Below minimum,10.0,29.0,True,False,2026-01-09,181250,1023,7774800,93.0,B,36,225000,0,0
+CAN-016,Lakeview Peanut Butter 800g,Canned & Packaged,Lakeview Wholesale,6,12,12000,14600,99,353,3.922222,2.64884,25.2,OK,11.0,35.0,False,False,2026-01-25,1188000,1281,18702600,73.5,A,0,0,0,0
+CAN-017,Lakeview Jam 450g,Canned & Packaged,Kampala Cash & Carry,1,24,5650,6800,187,348,3.866667,2.477766,48.4,Overstocked,5.0,9.0,False,False,2026-02-17,1056550,1265,8602000,91.1,B,0,0,51,288150
+CAN-018,Lakeview Instant Noodles 70g,Canned & Packaged,Lakeview Wholesale,6,12,750,900,18,524,5.822222,4.057391,3.1,Below minimum,17.0,52.0,True,True,2026-01-03,13500,1849,1664100,99.8,C,108,81000,0,0
+CAN-019,Lakeview Instant Noodles 5pk,Canned & Packaged,Lakeview Wholesale,6,6,3250,4000,258,614,6.822222,4.117864,37.8,Overstocked,17.0,58.0,False,False,2026-02-06,838500,2158,8632000,90.8,B,0,0,19,61750
+CAN-020,Lakeview Soup Mix 60g,Canned & Packaged,Lakeview Wholesale,6,12,1250,1500,441,1032,11.466667,6.017204,38.5,Overstocked,25.0,94.0,False,False,2026-02-07,551250,3712,5568000,96.1,C,0,0,39,48750
+CAN-021,Lakeview Pickles 400g,Canned & Packaged,Lakeview Wholesale,6,6,4300,5300,144,428,4.755556,2.88082,30.3,OK,12.0,41.0,False,False,2026-01-30,619200,1432,7589600,93.5,B,0,0,0,0
+CAN-022,Lakeview Mayonnaise 400ml,Canned & Packaged,Lakeview Wholesale,6,24,5300,6800,77,147,1.633333,1.344569,47.1,Overstocked,6.0,16.0,False,False,2026-02-16,408100,607,4127600,98.0,C,0,0,19,100700
+CAN-023,Choice Baked Beans 400g,Canned & Packaged,Lakeview Wholesale,6,6,3700,4600,156,559,6.211111,3.220351,25.1,OK,14.0,52.0,False,False,2026-01-25,577200,1919,8827400,90.4,B,0,0,0,0
+CAN-024,Choice Sweetcorn 400g,Canned & Packaged,Eastern Imports Ltd,10,12,3800,4800,185,572,6.355556,4.081504,29.1,OK,22.0,86.0,False,False,2026-01-29,703000,2026,9724800,89.1,B,0,0,0,0
+CAN-025,Choice Sardines 125g,Canned & Packaged,Lakeview Wholesale,6,12,3250,4200,205,536,5.955556,4.033319,34.4,OK,17.0,53.0,False,False,2026-02-03,666250,1834,7702800,93.3,B,0,0,0,0
+CAN-026,Choice Chopped Tomatoes 400g,Canned & Packaged,Kampala Cash & Carry,1,6,3450,4400,79,235,2.611111,1.834099,30.3,OK,4.0,7.0,False,False,2026-01-30,272550,773,3401200,98.6,C,0,0,0,0
+CAN-027,Choice Peanut Butter 400g,Canned & Packaged,Lakeview Wholesale,6,6,6300,8100,400,835,9.277778,4.57651,43.1,Overstocked,19.0,75.0,False,False,2026-02-12,2520000,2983,24162300,67.4,A,0,0,75,472500
+CAN-028,Choice Peanut Butter 800g,Canned & Packaged,Lakeview Wholesale,6,12,12350,15300,89,336,3.733333,2.803689,23.8,OK,12.0,35.0,False,False,2026-01-23,1099150,1300,19890000,72.0,A,0,0,0,0
+CAN-029,Choice Jam 450g,Canned & Packaged,Eastern Imports Ltd,10,6,5100,6100,201,526,5.844444,3.385067,34.4,OK,18.0,77.0,False,False,2026-02-03,1025100,1919,11705900,84.9,B,0,0,0,0
+CAN-030,Choice Instant Noodles 70g,Canned & Packaged,Lakeview Wholesale,6,6,750,1000,548,987,10.966667,5.997097,50.0,Overstocked,25.0,91.0,False,False,2026-02-19,411000,3395,3395000,98.7,C,0,0,164,123000
+CAN-031,Choice Soup Mix 60g,Canned & Packaged,Lakeview Wholesale,6,12,1200,1500,82,342,3.8,2.549289,21.6,OK,11.0,34.0,False,False,2026-01-21,98400,1339,2008500,99.7,C,0,0,0,0
+CAN-032,Choice Coconut Milk 400ml,Canned & Packaged,Lakeview Wholesale,6,12,3750,4500,188,553,6.144444,3.303254,30.6,OK,14.0,51.0,False,False,2026-01-30,705000,2051,9229500,89.8,B,0,0,0,0
+CAN-033,Choice Pickles 400g,Canned & Packaged,Lakeview Wholesale,6,12,5000,6000,394,1143,12.7,6.591534,31.0,OK,27.0,104.0,False,False,2026-01-31,1970000,3912,23472000,68.1,A,0,0,0,0
+CAN-034,Choice Tomato Sauce 500ml,Canned & Packaged,Lakeview Wholesale,6,24,4150,5000,205,455,5.055556,2.532313,40.5,Overstocked,11.0,42.0,False,False,2026-02-09,850750,1720,8600000,91.2,B,0,0,28,116200
+SNA-001,Crunch Glucose Biscuits 100g,Snacks & Biscuits,Crunch Foods Uganda,5,12,750,1000,173,380,4.222222,2.74692,41.0,Overstocked,11.0,33.0,False,False,2026-02-10,129750,1278,1278000,99.9,C,0,0,25,18750
+SNA-002,Crunch Potato Crisps 50g,Snacks & Biscuits,Crunch Foods Uganda,5,6,1350,1700,246,543,6.033333,3.181583,40.8,Overstocked,12.0,43.0,False,False,2026-02-09,332100,1828,3107600,99.0,C,0,0,34,45900
+SNA-003,Crunch Potato Crisps 150g,Snacks & Biscuits,Crunch Foods Uganda,5,24,2600,3200,78,391,4.344444,2.752572,18.0,OK,11.0,33.0,False,False,2026-01-18,202800,1441,4611200,97.3,C,0,0,0,0
+SNA-004,Crunch Cheese Puffs 60g,Snacks & Biscuits,Crunch Foods Uganda,5,12,1000,1300,184,575,6.388889,3.785527,28.8,OK,14.0,46.0,False,False,2026-01-28,184000,2193,2850900,99.2,C,0,0,0,0
+SNA-005,Crunch Chocolate Block 100g,Snacks & Biscuits,Crunch Foods Uganda,5,6,5450,7100,205,631,7.011111,3.333502,29.2,OK,13.0,49.0,False,False,2026-01-29,1117250,2182,15492200,78.3,A,0,0,0,0
+SNA-006,Crunch Popcorn 100g,Snacks & Biscuits,Crunch Foods Uganda,5,24,1500,1900,148,675,7.5,4.394199,19.7,OK,17.0,55.0,False,False,2026-01-19,222000,2244,4263600,97.8,C,0,0,0,0
+SNA-007,Tasty Cream Biscuits 200g,Snacks & Biscuits,Crunch Foods Uganda,5,12,2500,3200,184,448,4.977778,3.684092,37.0,Overstocked,14.0,39.0,False,False,2026-02-06,460000,1477,4726400,97.0,C,0,0,9,22500
+SNA-008,Tasty Digestive Biscuits 400g,Snacks & Biscuits,Crunch Foods Uganda,5,24,3950,4800,86,229,2.544444,1.983987,33.8,OK,8.0,21.0,False,False,2026-02-02,339700,816,3916800,98.2,C,0,0,0,0
+SNA-009,Tasty Glucose Biscuits 100g,Snacks & Biscuits,Crunch Foods Uganda,5,6,800,1000,22,307,3.411111,2.30239,6.4,Below minimum,9.0,27.0,True,False,2026-01-06,17600,1004,1004000,99.9,C,54,43200,0,0
+SNA-010,Tasty Potato Crisps 50g,Snacks & Biscuits,Crunch Foods Uganda,5,24,1250,1500,115,320,3.555556,2.472824,32.3,OK,10.0,28.0,False,False,2026-02-01,143750,1218,1827000,99.7,C,0,0,0,0
+SNA-011,Tasty Chocolate Bar 40g,Snacks & Biscuits,Crunch Foods Uganda,5,12,2200,2700,29,120,1.333333,1.189845,21.8,OK,5.0,12.0,False,False,2026-01-21,63800,390,1053000,99.9,C,0,0,0,0
+SNA-012,Tasty Chocolate Block 100g,Snacks & Biscuits,Crunch Foods Uganda,5,12,4700,6100,171,764,8.488889,3.978155,20.1,OK,15.0,58.0,False,False,2026-01-20,803700,2970,18117000,75.4,A,0,0,0,0
+SNA-013,Tasty Sweets Jar 500g,Snacks & Biscuits,Kampala Cash & Carry,1,6,6150,7700,531,1341,14.9,7.004092,35.6,Overstocked,12.0,27.0,False,False,2026-02-04,3265650,4819,37106300,57.9,A,0,0,9,55350
+SNA-014,Tasty Salted Peanuts 200g,Snacks & Biscuits,Crunch Foods Uganda,5,6,2400,3100,323,867,9.633333,4.376777,33.5,OK,17.0,66.0,False,False,2026-02-02,775200,3082,9554200,89.3,B,0,0,0,0
+SNA-015,Tasty Cashew Nuts 200g,Snacks & Biscuits,Kampala Cash & Carry,1,12,8300,10600,97,212,2.355556,1.862167,41.2,Overstocked,4.0,7.0,False,False,2026-02-10,805100,757,8024200,92.3,B,0,0,14,116200
+SNA-016,Tasty Cookies 150g,Snacks & Biscuits,Crunch Foods Uganda,5,6,3300,4000,61,655,7.277778,3.988826,8.4,Below minimum,15.0,52.0,False,False,2026-01-08,201300,2374,9496000,89.5,B,96,316800,0,0
+SNA-017,Tasty Wafers 90g,Snacks & Biscuits,Crunch Foods Uganda,5,24,1800,2300,288,694,7.711111,4.157691,37.3,Overstocked,16.0,55.0,False,False,2026-02-06,518400,2554,5874200,95.4,C,0,0,18,32400
+SNA-018,Tasty Chewing Gum 12pk,Snacks & Biscuits,Kampala Cash & Carry,1,24,2100,2600,134,656,7.288889,4.122409,18.4,OK,7.0,15.0,False,False,2026-01-18,281400,2350,6110000,95.1,C,0,0,0,0
+SNA-019,Mbale Cream Biscuits 200g,Snacks & Biscuits,Crunch Foods Uganda,5,12,2600,3300,227,505,5.611111,3.139793,40.5,Overstocked,12.0,41.0,False,False,2026-02-09,590200,1712,5649600,95.8,C,0,0,30,78000
+SNA-020,Mbale Digestive Biscuits 400g,Snacks & Biscuits,Crunch Foods Uganda,5,6,4200,5200,195,476,5.288889,2.736538,36.9,Overstocked,11.0,38.0,False,False,2026-02-05,819000,1663,8647600,90.7,B,0,0,9,37800
+SNA-021,Mbale Glucose Biscuits 100g,Snacks & Biscuits,Kampala Cash & Carry,1,6,800,1000,211,774,8.6,4.957799,24.5,OK,9.0,18.0,False,False,2026-01-24,168800,2688,2688000,99.4,C,0,0,0,0
+SNA-022,Mbale Potato Crisps 150g,Snacks & Biscuits,Crunch Foods Uganda,5,24,3000,3600,103,439,4.877778,2.4487,21.1,OK,10.0,35.0,False,False,2026-01-21,309000,1453,5230800,96.7,C,0,0,0,0
+SNA-023,Mbale Chocolate Bar 40g,Snacks & Biscuits,Crunch Foods Uganda,5,12,2250,2700,304,672,7.466667,3.952527,40.7,Overstocked,15.0,53.0,False,False,2026-02-09,684000,2317,6255900,94.7,B,0,0,42,94500
+SNA-024,Mbale Chocolate Block 100g,Snacks & Biscuits,Crunch Foods Uganda,5,12,5750,7100,263,601,6.677778,3.622116,39.4,Overstocked,14.0,48.0,False,False,2026-02-08,1512250,2228,15818800,77.6,A,0,0,29,166750
+SNA-025,Mbale Salted Peanuts 200g,Snacks & Biscuits,Crunch Foods Uganda,5,12,2300,2800,187,651,7.233333,3.92643,25.9,OK,15.0,52.0,False,False,2026-01-25,430100,2398,6714400,94.2,B,0,0,0,0
+SNA-026,Mbale Cashew Nuts 200g,Snacks & Biscuits,Crunch Foods Uganda,5,24,8950,11100,195,793,8.811111,5.365086,22.1,OK,20.0,65.0,False,False,2026-01-22,1745250,2731,30314100,62.0,A,0,0,0,0
+SNA-027,Mbale Popcorn 100g,Snacks & Biscuits,Kampala Cash & Carry,1,24,1450,1900,290,1289,14.322222,6.527088,20.2,OK,11.0,26.0,False,False,2026-01-20,420500,4516,8580400,91.3,B,0,0,0,0
+SNA-028,Mbale Cookies 150g,Snacks & Biscuits,Crunch Foods Uganda,5,12,3100,3800,355,783,8.7,4.410024,40.8,Overstocked,17.0,61.0,False,False,2026-02-09,1100500,2895,11001000,87.1,B,0,0,50,155000
+SNA-029,Mbale Wafers 90g,Snacks & Biscuits,Kampala Cash & Carry,1,12,1750,2300,120,436,4.844444,2.808139,24.8,OK,5.0,10.0,False,False,2026-01-24,210000,1466,3371800,98.7,C,0,0,0,0
+SNA-030,Mbale Chewing Gum 12pk,Snacks & Biscuits,Crunch Foods Uganda,5,12,1950,2500,203,758,8.422222,4.030719,24.1,OK,15.0,58.0,False,False,2026-01-24,395850,2674,6685000,94.3,B,0,0,0,0
+BKF-001,Sunrise Instant Oats Sachets 10pk,Breakfast Foods,Sunrise Foods Ltd,4,24,5350,6400,146,579,6.433333,3.759781,22.7,OK,13.0,39.0,False,False,2026-01-22,781100,1999,12793600,83.5,B,0,0,0,0
+BKF-002,Sunrise Chocolate Spread 400g,Breakfast Foods,Sunrise Foods Ltd,4,24,8350,10100,351,1220,13.555556,6.871389,25.9,OK,23.0,78.0,False,False,2026-01-25,2930850,4258,43005800,54.4,A,0,0,0,0
+BKF-003,Sunrise Breakfast Biscuits 300g,Breakfast Foods,Sunrise Foods Ltd,4,24,3500,4200,357,856,9.511111,4.910993,37.5,Overstocked,17.0,56.0,False,False,2026-02-06,1249500,3057,12839400,83.3,B,0,0,24,84000
+BKF-004,Sunrise Granola 400g,Breakfast Foods,Kampala Cash & Carry,1,24,10350,12800,122,554,6.155556,3.765339,19.8,OK,7.0,14.0,False,False,2026-01-19,1262700,1977,25305600,65.6,A,0,0,0,0
+BKF-005,Sunrise Hot Chocolate Sachets 10pk,Breakfast Foods,Sunrise Foods Ltd,4,6,5750,7100,156,681,7.566667,4.232167,20.6,OK,14.0,45.0,False,False,2026-01-20,897000,2608,18516800,74.3,A,0,0,0,0
+BKF-006,Sunrise Honey Squeeze 350g,Breakfast Foods,Kampala Cash & Carry,1,24,6850,8800,172,480,5.333333,2.856099,32.3,OK,5.0,11.0,False,False,2026-02-01,1178200,1750,15400000,78.8,A,0,0,0,0
+BKF-007,Golden Cereal Bars 6pk,Breakfast Foods,Sunrise Foods Ltd,4,12,5550,6900,168,443,4.922222,2.961277,34.1,OK,10.0,30.0,False,False,2026-02-03,932400,1622,11191800,86.4,B,0,0,0,0
+BKF-008,Golden Pancake Mix 500g,Breakfast Foods,Sunrise Foods Ltd,4,24,4150,5100,397,930,10.333333,4.571529,38.4,Overstocked,16.0,58.0,False,False,2026-02-07,1647550,3519,17946900,75.7,A,0,0,35,145250
+BKF-009,Golden Instant Oats Sachets 10pk,Breakfast Foods,Sunrise Foods Ltd,4,6,4800,5900,316,748,8.311111,4.137101,38.0,Overstocked,14.0,48.0,False,False,2026-02-07,1516800,2565,15133500,79.7,A,0,0,25,120000
+BKF-010,Golden Chocolate Spread 400g,Breakfast Foods,Kampala Cash & Carry,1,24,7350,8900,275,741,8.233333,4.083538,33.4,OK,7.0,16.0,False,False,2026-02-02,2021250,2683,23878700,67.8,A,0,0,0,0
+BKF-011,Golden Granola 400g,Breakfast Foods,Kampala Cash & Carry,1,6,9150,11300,91,384,4.266667,2.882727,21.3,OK,5.0,10.0,False,False,2026-01-21,832650,1343,15175900,79.5,A,0,0,0,0
+BKF-012,Golden Hot Chocolate Sachets 10pk,Breakfast Foods,Sunrise Foods Ltd,4,12,5400,6600,61,170,1.888889,1.509851,32.3,OK,5.0,13.0,False,False,2026-02-01,329400,622,4105200,98.1,C,0,0,0,0
+BKF-013,Golden Coffee Sachets 20pk,Breakfast Foods,Sunrise Foods Ltd,4,12,5000,6400,189,495,5.5,3.291972,34.4,OK,11.0,33.0,False,False,2026-02-03,945000,1804,11545600,85.3,B,0,0,0,0
+BKF-014,Golden Honey Squeeze 350g,Breakfast Foods,Sunrise Foods Ltd,4,12,7550,9100,429,1103,12.255556,6.543821,35.0,OK,22.0,72.0,False,False,2026-02-04,3238950,3781,34407100,60.6,A,0,0,0,0
+BKF-015,Daily Cereal Bars 6pk,Breakfast Foods,Sunrise Foods Ltd,4,24,6900,8300,165,378,4.2,2.601642,39.3,Overstocked,9.0,26.0,False,False,2026-02-08,1138500,1374,11404200,85.8,B,0,0,18,124200
+BKF-016,Daily Instant Oats Sachets 10pk,Breakfast Foods,Sunrise Foods Ltd,4,12,5000,6400,274,1114,12.377778,5.935189,22.1,OK,20.0,70.0,False,False,2026-01-22,1370000,3663,23443200,68.5,A,0,0,0,0
+BKF-017,Daily Rusks 250g,Breakfast Foods,Kampala Cash & Carry,1,6,3350,4100,182,570,6.333333,4.167828,28.7,OK,7.0,14.0,False,False,2026-01-28,609700,2100,8610000,90.9,B,0,0,0,0
+BKF-018,Daily Hot Chocolate Sachets 10pk,Breakfast Foods,Sunrise Foods Ltd,4,6,6250,7800,145,534,5.933333,3.256109,24.4,OK,11.0,35.0,False,False,2026-01-24,906250,1911,14905800,80.1,B,0,0,0,0
+BKF-019,Daily Tea Bags 100pk,Breakfast Foods,Sunrise Foods Ltd,4,24,5500,6800,119,434,4.822222,2.667228,24.7,OK,9.0,29.0,False,False,2026-01-24,654500,1528,10390400,87.7,B,0,0,0,0
+BKF-020,Daily Coffee Sachets 20pk,Breakfast Foods,Sunrise Foods Ltd,4,6,5000,6400,638,1679,18.655556,8.378894,34.2,OK,28.0,103.0,False,False,2026-02-03,3190000,5800,37120000,57.4,A,0,0,0,0
+HOU-001,CleanHome Laundry Detergent 500g,Household,Kampala Cash & Carry,1,1,2500,3300,194,392,4.355556,2.491834,44.5,Overstocked,5.0,10.0,False,False,2026-02-13,485000,1370,4521000,97.4,C,0,0,41,102500
+HOU-002,CleanHome Laundry Detergent 1kg,Household,CleanHome Distributors,7,6,5100,6700,146,630,7.0,4.036352,20.9,OK,18.0,67.0,False,False,2026-01-20,744600,2206,14780200,80.6,B,0,0,0,0
+HOU-003,CleanHome Bar Soap 800g,Household,CleanHome Distributors,7,1,3250,4200,159,297,3.3,2.101097,48.2,Overstocked,10.0,34.0,False,False,2026-02-17,516750,991,4162200,98.0,C,0,0,43,139750
+HOU-004,CleanHome Dish Soap 1L,Household,CleanHome Distributors,7,6,4350,5800,189,352,3.911111,2.577537,48.3,Overstocked,12.0,40.0,False,False,2026-02-17,822150,1278,7412400,93.6,B,0,0,52,226200
+HOU-005,CleanHome Bleach 750ml,Household,CleanHome Distributors,7,1,2250,2900,39,148,1.644444,1.5673,23.7,OK,7.0,19.0,False,False,2026-01-23,87750,490,1421000,99.9,C,0,0,0,0
+HOU-006,CleanHome Toilet Paper 10pk,Household,CleanHome Distributors,7,6,6700,8900,63,221,2.455556,1.855215,25.7,OK,9.0,27.0,False,False,2026-01-25,422100,695,6185500,94.9,B,0,0,0,0
+HOU-007,CleanHome Paper Towels 2pk,Household,CleanHome Distributors,7,12,5450,7100,16,122,1.355556,1.283527,11.8,Below minimum,6.0,16.0,True,False,2026-01-11,87200,444,3152400,98.9,C,24,130800,0,0
+HOU-008,CleanHome Trash Bags 20pk,Household,CleanHome Distributors,7,1,4350,5200,235,357,3.966667,2.275665,59.2,Overstocked,10.0,38.0,False,False,2026-02-28,1022250,1292,6718400,94.1,B,0,0,96,417600
+HOU-009,CleanHome Sponges 3pk,Household,CleanHome Distributors,7,1,2100,2600,85,169,1.877778,1.475095,45.3,Overstocked,7.0,21.0,False,False,2026-02-14,178500,603,1567800,99.8,C,0,0,19,39900
+HOU-010,CleanHome Matches 10pk,Household,CleanHome Distributors,7,1,1320,1700,473,688,7.644444,3.828665,61.9,Overstocked,17.0,71.0,False,False,2026-03-02,624360,2685,4564500,97.4,C,0,0,205,270600
+HOU-011,CleanHome Candles 6pk,Household,CleanHome Distributors,7,1,3600,4500,143,225,2.5,1.768958,57.2,Overstocked,8.0,26.0,False,False,2026-02-26,514800,778,3501000,98.6,C,0,0,55,198000
+HOU-012,CleanHome Air Freshener 300ml,Household,CleanHome Distributors,7,12,6900,8900,221,337,3.744444,2.429043,59.0,Overstocked,11.0,38.0,False,False,2026-02-28,1524900,1256,11178400,86.6,B,0,0,89,614100
+HOU-013,CleanHome Light Bulb 12W,Household,CleanHome Distributors,7,6,4550,5900,350,899,9.988889,4.95484,35.0,OK,22.0,92.0,False,False,2026-02-04,1592500,3137,18508300,74.6,A,0,0,0,0
+HOU-014,Sparkle Laundry Detergent 500g,Household,CleanHome Distributors,7,1,2850,3600,263,439,4.877778,3.414535,53.9,Overstocked,15.0,50.0,False,False,2026-02-22,749550,1458,5248800,96.6,C,0,0,92,262200
+HOU-015,Sparkle Laundry Detergent 1kg,Household,Lakeview Wholesale,6,12,4900,6500,63,0,0.0,0.0,,No recent sales,0.0,0.0,False,False,,308700,146,949000,100.0,C,0,0,0,0
+HOU-016,Sparkle Bar Soap 800g,Household,Lakeview Wholesale,6,1,3300,4200,181,484,5.377778,3.106997,33.7,OK,13.0,46.0,False,False,2026-02-02,597300,1602,6728400,94.0,B,0,0,0,0
+HOU-017,Sparkle Bleach 750ml,Household,Lakeview Wholesale,6,6,2250,2900,619,848,9.422222,4.499632,65.7,Overstocked,19.0,76.0,False,False,2026-03-06,1392750,2904,8421600,91.7,B,0,0,289,650250
+HOU-018,Sparkle Floor Cleaner 1L,Household,Lakeview Wholesale,6,6,4350,5700,115,292,3.244444,2.279913,35.4,Overstocked,10.0,30.0,False,False,2026-02-04,500250,985,5614500,95.9,C,0,0,1,4350
+HOU-019,Sparkle Trash Bags 20pk,Household,CleanHome Distributors,7,12,4700,6100,128,405,4.5,2.674264,28.4,OK,12.0,44.0,False,False,2026-01-28,601600,1502,9162200,89.9,B,0,0,0,0
+HOU-020,Sparkle Sponges 3pk,Household,CleanHome Distributors,7,6,2200,2800,88,0,0.0,0.0,,No recent sales,0.0,0.0,False,False,,193600,202,565600,100.0,C,0,0,0,0
+HOU-021,Sparkle Candles 6pk,Household,CleanHome Distributors,7,12,3850,4900,151,327,3.633333,2.235817,41.6,Overstocked,10.0,36.0,False,False,2026-02-10,581350,1139,5581100,96.0,C,0,0,23,88550
+HOU-022,Brite Laundry Detergent 500g,Household,CleanHome Distributors,7,12,2950,3800,161,368,4.088889,2.696833,39.4,Overstocked,12.0,41.0,False,False,2026-02-08,474950,1232,4681600,97.2,C,0,0,17,50150
+HOU-023,Brite Laundry Detergent 1kg,Household,CleanHome Distributors,7,12,5200,7000,107,429,4.766667,2.804691,22.4,OK,13.0,47.0,False,False,2026-01-22,556400,1616,11312000,85.9,B,0,0,0,0
+HOU-024,Brite Dish Soap 500ml,Household,CleanHome Distributors,7,1,2400,3100,476,895,9.944444,5.055559,47.9,Overstocked,23.0,93.0,False,False,2026-02-16,1142400,3152,9771200,88.6,B,0,0,127,304800
+HOU-025,Brite Dish Soap 1L,Household,Lakeview Wholesale,6,6,3900,5200,161,282,3.133333,1.926748,51.4,Overstocked,8.0,27.0,False,False,2026-02-20,627900,1054,5480800,96.4,C,0,0,51,198900
+HOU-026,Brite Bleach 2L,Household,CleanHome Distributors,7,12,5250,7000,90,170,1.888889,1.561075,47.6,Overstocked,7.0,21.0,False,False,2026-02-16,472500,611,4277000,97.6,C,0,0,23,120750
+HOU-027,Brite Candles 6pk,Household,Kampala Cash & Carry,1,1,3650,4500,98,389,4.322222,2.855422,22.7,OK,5.0,10.0,False,False,2026-01-22,357700,1295,5827500,95.5,C,0,0,0,0
+HOU-028,Brite Insecticide Spray 300ml,Household,CleanHome Distributors,7,1,7300,9200,69,175,1.944444,1.698387,35.5,Overstocked,8.0,22.0,False,False,2026-02-04,503700,629,5786800,95.6,C,0,0,0,0
+HOU-029,Brite Air Freshener 300ml,Household,CleanHome Distributors,7,6,6750,8900,269,419,4.655556,2.562307,57.8,Overstocked,12.0,45.0,False,False,2026-02-26,1815750,1507,13412300,82.9,B,0,0,106,715500
+HOU-030,Brite Light Bulb 12W,Household,CleanHome Distributors,7,12,4550,5900,155,538,5.977778,3.194018,25.9,OK,14.0,56.0,False,False,2026-01-25,705250,1980,11682000,85.1,B,0,0,0,0
+PER-001,Glow Toothpaste 75ml,Personal Care,Glow Personal Care Ltd,8,12,2750,3400,71,215,2.388889,1.693971,29.7,OK,8.0,28.0,False,False,2026-01-29,195250,794,2699600,99.3,C,0,0,0,0
+PER-002,Glow Toothpaste 150ml,Personal Care,Glow Personal Care Ltd,8,1,4800,5900,536,699,7.766667,3.687361,69.0,Overstocked,18.0,81.0,False,False,2026-03-10,2572800,2436,14372400,81.4,B,0,0,264,1267200
+PER-003,Glow Toothbrush single,Personal Care,Glow Personal Care Ltd,8,6,1950,2700,85,323,3.588889,2.393317,23.7,OK,12.0,41.0,False,False,2026-01-23,165750,1089,2940300,99.1,C,0,0,0,0
+PER-004,Glow Body Lotion 200ml,Personal Care,Glow Personal Care Ltd,8,1,5550,7100,27,118,1.311111,1.259967,20.6,OK,6.0,17.0,False,False,2026-01-20,149850,463,3287300,98.8,C,0,0,0,0
+PER-005,Glow Body Lotion 400ml,Personal Care,Glow Personal Care Ltd,8,6,10200,13700,103,311,3.455556,2.459383,29.8,OK,12.0,40.0,False,False,2026-01-29,1050600,1147,15713900,77.9,A,0,0,0,0
+PER-006,Glow Shampoo 400ml,Personal Care,Glow Personal Care Ltd,8,12,8200,10500,41,157,1.744444,1.48067,23.5,OK,7.0,21.0,False,False,2026-01-23,336200,572,6006000,95.2,C,0,0,0,0
+PER-007,Glow Roll-on Deodorant 50ml,Personal Care,Glow Personal Care Ltd,8,6,3750,4800,259,479,5.322222,3.256205,48.7,Overstocked,16.0,59.0,False,False,2026-02-17,971250,1705,8184000,92.2,B,0,0,72,270000
+PER-008,Glow Body Spray 150ml,Personal Care,Glow Personal Care Ltd,8,12,6300,7900,154,317,3.522222,2.509433,43.7,Overstocked,12.0,41.0,False,False,2026-02-12,970200,1119,8840100,90.3,B,0,0,30,189000
+PER-009,Glow Petroleum Jelly 250ml,Personal Care,Glow Personal Care Ltd,8,6,5450,7000,160,557,6.188889,3.447502,25.9,OK,17.0,67.0,False,False,2026-01-25,872000,2052,14364000,81.7,B,0,0,0,0
+PER-010,Glow Sanitary Pads 16pk,Personal Care,Glow Personal Care Ltd,8,12,5500,7100,346,0,0.0,0.0,,No recent sales,0.0,0.0,False,False,,1903000,777,5516700,96.3,C,0,0,0,0
+PER-011,Glow Razor 3pk,Personal Care,Glow Personal Care Ltd,8,6,3850,4700,97,354,3.933333,2.659729,24.7,OK,13.0,45.0,False,False,2026-01-24,373450,1253,5889100,95.3,C,0,0,0,0
+PER-012,Glow Talc Powder 200g,Personal Care,Glow Personal Care Ltd,8,1,4250,5400,176,496,5.511111,3.208992,31.9,OK,15.0,60.0,False,False,2026-01-31,748000,1822,9838800,88.3,B,0,0,0,0
+PER-013,Pure Bath Soap 100g,Personal Care,Glow Personal Care Ltd,8,12,1350,1700,157,288,3.2,2.115752,49.1,Overstocked,10.0,36.0,False,False,2026-02-18,211950,951,1616700,99.8,C,0,0,45,60750
+PER-014,Pure Toothpaste 150ml,Personal Care,Glow Personal Care Ltd,8,6,5100,6600,313,579,6.433333,4.110961,48.7,Overstocked,20.0,72.0,False,False,2026-02-17,1596300,1956,12909600,83.1,B,0,0,87,443700
+PER-015,Pure Body Lotion 200ml,Personal Care,Kampala Cash & Carry,1,6,5900,7500,16,514,5.711111,4.067532,2.8,Below minimum,7.0,13.0,False,False,2026-01-02,94400,1881,14107500,82.1,B,108,637200,0,0
+PER-016,Pure Conditioner 250ml,Personal Care,Glow Personal Care Ltd,8,12,5300,6900,107,151,1.677778,1.279289,63.8,Overstocked,6.0,20.0,False,False,2026-03-04,567100,587,4050300,98.1,C,0,0,48,254400
+PER-017,Pure Petroleum Jelly 100ml,Personal Care,Glow Personal Care Ltd,8,12,2900,3700,1055,1412,15.688889,6.976114,67.2,Overstocked,33.0,159.0,False,False,2026-03-08,3059500,5063,18733100,72.9,A,0,0,505,1464500
+PER-018,Pure Sanitary Pads 8pk,Personal Care,Glow Personal Care Ltd,8,6,2850,3700,402,746,8.288889,4.141444,48.5,Overstocked,20.0,87.0,False,False,2026-02-17,1145700,2606,9642200,89.2,B,0,0,111,316350
+PER-019,Pure Razor 3pk,Personal Care,Glow Personal Care Ltd,8,6,3700,4900,294,449,4.988889,3.037202,58.9,Overstocked,15.0,55.0,False,False,2026-02-27,1087800,1553,7609700,93.4,B,0,0,119,440300
+PER-020,Velvet Bath Soap 3pk,Personal Care,Kampala Cash & Carry,1,1,4050,5500,36,0,0.0,0.0,,No recent sales,0.0,0.0,False,False,,145800,113,621500,100.0,C,0,0,0,0
+PER-021,Velvet Toothpaste 75ml,Personal Care,Glow Personal Care Ltd,8,6,2800,3400,335,536,5.955556,3.609946,56.3,Overstocked,17.0,65.0,False,False,2026-02-25,938000,1965,6681000,94.4,B,0,0,126,352800
+PER-022,Velvet Toothpaste 150ml,Personal Care,Glow Personal Care Ltd,8,1,4750,6500,183,321,3.566667,2.486141,51.3,Overstocked,12.0,41.0,False,False,2026-02-20,869250,1195,7767500,93.1,B,0,0,58,275500
+PER-023,Velvet Body Lotion 200ml,Personal Care,Glow Personal Care Ltd,8,1,5250,6900,73,119,1.322222,1.279289,55.2,Overstocked,6.0,17.0,False,False,2026-02-24,383250,410,2829000,99.2,C,0,0,26,136500
+PER-024,Velvet Shampoo 250ml,Personal Care,Kampala Cash & Carry,1,1,5650,7100,706,1026,11.4,6.038826,61.9,Overstocked,10.0,22.0,False,False,2026-03-02,3988900,3556,25247600,66.0,A,0,0,307,1734550
+PER-025,Velvet Conditioner 250ml,Personal Care,Kampala Cash & Carry,1,12,4800,6600,180,411,4.566667,3.039256,39.4,Overstocked,6.0,11.0,False,False,2026-02-08,864000,1476,9741600,88.9,B,0,0,20,96000
+PER-026,Velvet Body Spray 150ml,Personal Care,Glow Personal Care Ltd,8,6,6800,8700,106,219,2.433333,2.000281,43.6,Overstocked,10.0,30.0,False,False,2026-02-12,720800,850,7395000,93.7,B,0,0,20,136000
+PER-027,Velvet Sanitary Pads 16pk,Personal Care,Glow Personal Care Ltd,8,1,5350,7100,494,759,8.433333,4.347413,58.6,Overstocked,21.0,89.0,False,False,2026-02-27,2642900,2629,18665900,73.7,A,0,0,198,1059300
+PER-028,Velvet Hand Wash 250ml,Personal Care,Glow Personal Care Ltd,8,6,2850,3700,76,203,2.255556,1.738921,33.7,OK,9.0,28.0,False,False,2026-02-02,216600,684,2530800,99.4,C,0,0,0,0
+BAB-001,MamaCare Diapers Newborn 20pk,Baby & Health,MamaCare Health Supplies,7,1,18600,22500,115,250,2.777778,2.166018,41.4,Overstocked,10.0,30.0,False,False,2026-02-10,2139000,825,18562500,74.0,A,0,0,17,316200
+BAB-002,MamaCare Diapers Small 30pk,Baby & Health,MamaCare Health Supplies,7,1,28700,35300,57,203,2.255556,1.659573,25.3,OK,8.0,24.0,False,False,2026-01-25,1635900,656,23156800,68.8,A,0,0,0,0
+BAB-003,MamaCare Diapers Medium 28pk,Baby & Health,MamaCare Health Supplies,7,6,26600,31400,34,158,1.755556,1.630545,19.4,OK,8.0,21.0,False,False,2026-01-19,904400,567,17803800,75.9,A,0,0,0,0
+BAB-004,MamaCare Diapers Large 26pk,Baby & Health,Kampala Cash & Carry,1,12,29250,35700,71,0,0.0,0.0,,No recent sales,0.0,0.0,False,False,,2076750,398,14208600,81.9,B,0,0,0,0
+BAB-005,MamaCare Baby Wipes 80pk,Baby & Health,MamaCare Health Supplies,7,1,5450,7000,234,0,0.0,0.0,,No recent sales,0.0,0.0,False,False,,1275300,701,4907000,96.9,C,0,0,0,0
+BAB-006,MamaCare Baby Lotion 200ml,Baby & Health,MamaCare Health Supplies,7,6,7100,8900,163,681,7.566667,4.292795,21.5,OK,19.0,72.0,False,False,2026-01-21,1157300,2500,22250000,70.8,A,0,0,0,0
+BAB-007,MamaCare Baby Powder 200g,Baby & Health,Lakeview Wholesale,6,12,5500,6900,242,496,5.511111,3.281697,43.9,Overstocked,14.0,48.0,False,False,2026-02-12,1331000,1809,12482100,83.8,B,0,0,49,269500
+BAB-008,MamaCare Infant Formula 400g,Baby & Health,MamaCare Health Supplies,7,1,23050,29800,68,277,3.077778,1.775158,22.1,OK,8.0,30.0,False,False,2026-01-22,1567400,955,28459000,63.2,A,0,0,0,0
+BAB-009,MamaCare Baby Cereal 350g,Baby & Health,MamaCare Health Supplies,7,6,9700,12500,152,295,3.277778,2.055564,46.4,Overstocked,9.0,32.0,False,False,2026-02-15,1474400,960,12000000,84.4,B,0,0,37,358900
+BAB-010,MamaCare Hand Sanitiser 250ml,Baby & Health,MamaCare Health Supplies,7,6,4750,6000,158,385,4.277778,2.513012,36.9,Overstocked,11.0,41.0,False,False,2026-02-05,750500,1320,7920000,92.7,B,0,0,8,38000
+BAB-011,TinyTots Diapers Small 30pk,Baby & Health,MamaCare Health Supplies,7,12,25850,31900,80,317,3.522222,2.284426,22.7,OK,10.0,35.0,False,False,2026-01-22,2068000,1121,35759900,59.5,A,0,0,0,0
+BAB-012,TinyTots Diapers Medium 28pk,Baby & Health,MamaCare Health Supplies,7,12,25500,32800,86,208,2.311111,1.882172,37.2,Overstocked,9.0,26.0,False,False,2026-02-06,2193000,701,22992800,69.2,A,0,0,5,127500
+BAB-013,TinyTots Diapers Large 26pk,Baby & Health,MamaCare Health Supplies,7,6,27800,33700,150,275,3.055556,2.19479,49.1,Overstocked,10.0,32.0,False,False,2026-02-18,4170000,904,30464800,61.5,A,0,0,43,1195400
+BAB-014,TinyTots Baby Lotion 200ml,Baby & Health,MamaCare Health Supplies,7,12,8250,9900,19,81,0.9,1.017267,21.1,OK,5.0,12.0,False,False,2026-01-21,156750,304,3009600,99.1,C,0,0,0,0
+BAB-015,TinyTots Baby Powder 200g,Baby & Health,MamaCare Health Supplies,7,12,5550,7200,70,161,1.788889,1.517645,39.1,Overstocked,7.0,20.0,False,False,2026-02-08,388500,537,3866400,98.4,C,0,0,7,38850
+BAB-016,TinyTots Infant Formula 900g,Baby & Health,MamaCare Health Supplies,7,6,49900,61600,118,272,3.022222,2.530612,39.0,Overstocked,12.0,34.0,False,False,2026-02-08,5888200,991,61045600,47.8,A,0,0,12,598800
+BAB-017,TinyTots Baby Cereal 350g,Baby & Health,MamaCare Health Supplies,7,12,8500,11000,126,251,2.788889,1.875294,45.2,Overstocked,9.0,29.0,False,False,2026-02-14,1071000,919,10109000,88.0,B,0,0,28,238000
+BAB-018,TinyTots Baby Soap 100g,Baby & Health,MamaCare Health Supplies,7,12,2300,2800,39,115,1.277778,1.307092,30.5,OK,6.0,15.0,False,False,2026-01-30,89700,388,1086400,99.9,C,0,0,0,0
+BAB-019,TinyTots Hand Sanitiser 250ml,Baby & Health,MamaCare Health Supplies,7,12,4550,5600,128,243,2.7,2.106437,47.4,Overstocked,10.0,29.0,False,False,2026-02-16,582400,926,5185600,96.7,C,0,0,33,150150
+BAB-020,TinyTots Vitamin C 30 tabs,Baby & Health,MamaCare Health Supplies,7,12,7050,9100,85,332,3.688889,2.160131,23.0,OK,10.0,36.0,False,False,2026-01-23,599250,1230,11193000,86.3,B,0,0,0,0
+BAB-021,Wellness Diapers Small 30pk,Baby & Health,MamaCare Health Supplies,7,1,24800,31100,64,113,1.255556,1.097096,51.0,Overstocked,5.0,14.0,False,False,2026-02-20,1587200,343,10667300,87.3,B,0,0,20,496000
+BAB-022,Wellness Diapers Large 26pk,Baby & Health,MamaCare Health Supplies,7,1,25450,31600,31,136,1.511111,1.530546,20.5,OK,7.0,18.0,False,False,2026-01-20,788950,445,14062000,82.3,B,0,0,0,0
+BAB-023,Wellness Infant Formula 400g,Baby & Health,MamaCare Health Supplies,7,12,28500,34300,52,98,1.088889,1.138148,47.8,Overstocked,5.0,13.0,False,False,2026-02-16,1482000,336,11524800,85.4,B,0,0,13,370500
+BAB-024,Wellness Infant Formula 900g,Baby & Health,MamaCare Health Supplies,7,6,44600,57500,90,359,3.988889,2.935618,22.6,OK,13.0,41.0,False,False,2026-01-22,4014000,1342,77165000,42.7,A,0,0,0,0
+BAB-025,Wellness Baby Cereal 350g,Baby & Health,MamaCare Health Supplies,7,12,8900,11400,125,299,3.322222,2.507641,37.6,Overstocked,11.0,35.0,False,False,2026-02-06,1112500,1063,12118200,84.0,B,0,0,8,71200
+BAB-026,Wellness Baby Soap 100g,Baby & Health,MamaCare Health Supplies,7,6,2450,3200,67,187,2.077778,1.609158,32.2,OK,8.0,23.0,False,False,2026-02-01,164150,686,2195200,99.6,C,0,0,0,0
+BAB-027,Wellness Plasters 20pk,Baby & Health,Lakeview Wholesale,6,6,2450,2900,64,138,1.533333,1.477927,41.7,Overstocked,6.0,16.0,False,False,2026-02-10,156800,537,1557300,99.8,C,0,0,10,24500
+BAB-028,Wellness Hand Sanitiser 250ml,Baby & Health,MamaCare Health Supplies,7,6,5150,6500,182,563,6.255556,3.973398,29.1,OK,18.0,62.0,False,False,2026-01-29,937300,1860,12090000,84.2,B,0,0,0,0
+BAB-029,Wellness Hand Sanitiser 500ml,Baby & Health,MamaCare Health Supplies,7,1,8850,11100,87,144,1.6,1.388557,54.4,Overstocked,7.0,19.0,False,False,2026-02-23,769950,516,5727600,95.7,C,0,0,31,274350
+BAB-030,Wellness Cough Syrup 100ml,Baby & Health,MamaCare Health Supplies,7,1,6650,8100,50,170,1.888889,1.651995,26.5,OK,8.0,22.0,False,False,2026-01-26,332500,547,4430700,97.5,C,0,0,0,0

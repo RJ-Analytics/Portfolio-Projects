@@ -1,0 +1,11 @@
+movement_id,date,code_raw,description,type_raw,qty,uom,unit_cost,ref,notes,movement_date,movement_type,product_code,match_how
+MX010,2025-09-10,TEMP-10,Misc item,SALE,2,pcs,,POS-MISC,,2025-09-10,Sale,,unmatched
+MX009,2025-07-19,TEMP-09,Misc item,SALE,3,pcs,,POS-MISC,,2025-07-19,Sale,,unmatched
+MX008,2025-11-07,TEMP-08,Misc item,SALE,3,pcs,,POS-MISC,,2025-11-07,Sale,,unmatched
+MX007,2025-05-30,TEMP-07,Misc item,SALE,3,pcs,,POS-MISC,,2025-05-30,Sale,,unmatched
+MX006,2025-11-02,TEMP-06,Misc item,SALE,3,pcs,,POS-MISC,,2025-11-02,Sale,,unmatched
+MX005,2025-09-23,TEMP-05,Misc item,SALE,3,pcs,,POS-MISC,,2025-09-23,Sale,,unmatched
+MX004,2025-04-13,TEMP-04,Misc item,SALE,2,pcs,,POS-MISC,,2025-04-13,Sale,,unmatched
+MX003,2025-11-16,TEMP-03,Misc item,SALE,1,pcs,,POS-MISC,,2025-11-16,Sale,,unmatched
+MX002,2025-03-10,TEMP-02,Misc item,SALE,3,pcs,,POS-MISC,,2025-03-10,Sale,,unmatched
+MX001,2025-04-11,TEMP-01,Misc item,SALE,3,pcs,,POS-MISC,,2025-04-11,Sale,,unmatched
