@@ -1,0 +1,32 @@
+step,issue,rows_affected,action
+B1 Layout,Title rows above the header and a total line below the data,4,Read from row 4 and dropped the rows that are not products
+B2 Codes,"Products listed twice (code in lowercase/with a trailing space, name in capitals)",12,"Treated them as one product; kept one row (cost chosen later, see B7)"
+B3 Numbers,"Pack size written as text ('x12', '12pcs', 'Box of 12')",79,Kept the number: units per carton
+B3 Numbers,"Unit cost written as text ('UGX 3,200', '3,200/=')",84,"Removed words, commas and symbols"
+B4 Checks,Selling price lower than cost (cost and price typed in the wrong columns),8,Swapped them back
+B5 Labels,"Category spelled in different ways ('Dairy', 'House hold', 'Breakfast' ...)",57,Mapped to the 10 standard categories
+B6 Suppliers,"Supplier typed in different ways ('Fresh Dairies', 'FRESH DAIRIES LTD.', 'KCC Wholesale')",98,"Matched to supplier_id: 283 exactly after tidying, 29 by closest-name match (difflib), 1 by alias"
+B7 Gaps,Shelf life blank,39,Filled with the median for the category
+C1 Load,Raw movement rows loaded,116426,Read every column as text
+C2 Duplicates,"Rows exported twice (same movement ID, identical content)",1720,Kept one copy of each
+C3 Dates,Dates written as dd/mm/yyyy,34417,Converted to a real date (slashes = day/month)
+C3 Dates,Dates written as d-Mon-yy,17172,Converted to a real date
+C3 Dates,Dates written as iso + time,9112,Converted to a real date
+C3 Dates,Dates written as excel serial,2289,Converted to a real date
+C3 Dates,Year typed as 2052,12,Set to 2025 (all other rows are 2025; month and day were checked against neighbouring IDs)
+C4 Labels,"Movement type spelled in different ways ('POS Sale', 'GRN', 'B/F' ...)",94341,Mapped to Opening / Receipt / Sale / Adjustment
+C5 Products,Product code: code in lowercase / spaces / missing hyphen,10270,Resolved to the product list code
+C5 Products,Product code: old (pre-March) code,931,Resolved to the product list code
+C5 Products,Product code: letter O typed for zero,329,Resolved to the product list code
+C5 Products,"Product code: blank code, matched by description",325,Resolved to the product list code
+C5 Products,Product code: unmatched,10,Moved to unmatched_movements.csv
+C5 Products,Description disagrees with the product the code resolved to,0,None: codes and descriptions agree (check passed)
+C6 Units,Receipts counted in cartons instead of units,3366,Multiplied by the pack size from the product list
+C6 Units,Sales written as negative numbers (old till) as well as positive,45395,"Sales stored as negative stock movements, receipts as positive; adjustments keep their own sign"
+C7 Gaps,Receipt with no unit cost,332,Filled with that product's median receipt cost
+C8 Labels,"Adjustment notes typed freely ('expired - dumped', 'breakage', 'count corr.')",967,Grouped into Expiry / Damage / Missing / Count correction / Unspecified
+B8 Duplicates,Duplicate product rows with different costs,3,Kept the cost closest to the median cost actually paid on receipts
+B9 Gaps,Unit cost blank in the product list,2,Filled with the median cost actually paid on receipts
+B9 Gaps,Selling price blank,5,"Cost x the median mark-up of its category, rounded to 100"
+E Checks,Products whose running stock ever went below zero,0,None: every product has one opening balance and the ledger never goes negative
+E Checks,Clean movement rows,114696,
